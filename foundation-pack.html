@@ -1,0 +1,3707 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#FAFAFA" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#0F0820" media="(prefers-color-scheme: dark)" />
+<title>Foundation Pack — Kree8studios</title>
+<meta name="description" content="The complete brand build for African founders. Strategy, identity, website, film, and pitch deck. One brief, one team, six weeks." />
+<!-- ── Favicon set ── -->
+<link rel="icon" type="image/svg+xml" href="assets/favicon/favicon.svg" />
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png" />
+<link rel="manifest" href="assets/favicon/site.webmanifest" />
+<meta name="theme-color" content="#3D1E6E" />
+
+<!-- ── Open Graph ── -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Kree8studios" />
+<meta property="og:title" content="The Foundation Pack — Kree8studios" />
+<meta property="og:description" content="A 6-to-8-week brand build for pre-Series A founders. Strategy, identity, site, film — one team, one invoice, one launch." />
+<meta property="og:url" content="https://kree8studios.com/foundation-pack.html" />
+<meta property="og:image" content="https://kree8studios.com/assets/og/og-foundation-pack.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:locale" content="en_NG" />
+
+<!-- ── Twitter / X card ── -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@kree8studios_" />
+<meta name="twitter:creator" content="@kree8studios_" />
+<meta name="twitter:title" content="The Foundation Pack — Kree8studios" />
+<meta name="twitter:description" content="A 6-to-8-week brand build for pre-Series A founders. Strategy, identity, site, film — one team, one invoice, one launch." />
+<meta name="twitter:image" content="https://kree8studios.com/assets/og/og-foundation-pack.jpg" />
+
+<!-- ── Canonical ── -->
+<link rel="canonical" href="https://kree8studios.com/foundation-pack.html" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<style>
+/* ─────────────────────────────────────────────────────────────
+   KREE8STUDIOS · DESIGN TOKENS (CLAUDE.md §4.6 — source of truth)
+   ───────────────────────────────────────────────────────────── */
+:root {
+  /* Brand · violet (light) */
+  --color-violet-core:   #3D1E6E;
+  --color-violet-hover:  #2C1455;
+  --color-violet-active: #1E0C3C;
+  --color-violet-50:     #F4EFFA;
+  --color-violet-100:    #E5D9F2;
+  --color-violet-200:    #C8B2E5;
+  --color-violet-300:    #9F7BC9;
+
+  /* Brand · violet (dark, lifted) */
+  --color-violet-lifted:        #9B6FE6;
+  --color-violet-lifted-hover:  #B589FF;
+  --color-violet-lifted-active: #7F5BC2;
+  --color-violet-lifted-50:     rgba(155, 111, 230, 0.08);
+  --color-violet-lifted-100:    rgba(155, 111, 230, 0.16);
+
+  /* Accent · electric blue */
+  --color-blue-core:   #0473C2;
+  --color-blue-hover:  #035A99;
+  --color-blue-active: #024375;
+  --color-blue-50:     #E8F1F9;
+  --color-blue-100:    #C9DFF0;
+
+  --color-blue-lifted:        #4DA8E8;
+  --color-blue-lifted-hover:  #6BB8EE;
+  --color-blue-lifted-active: #3D8FCC;
+
+  /* Neutrals */
+  --color-ink-1000: #0A0A0A;
+  --color-ink-900:  #1A1A1F;
+  --color-ink-700:  #2B2D33;
+  --color-ink-500:  #6B6E78;
+  --color-ink-300:  #B0B2BC;
+  --color-paper-50:  #FAFAFA;
+  --color-paper-100: #F2F2F0;
+  --color-paper-200: #E8E8E5;
+  --color-paper-300: #D8D8D4;
+
+  /* Dark canvas · violet-tinted midnight */
+  --color-midnight:          #0F0820;
+  --color-midnight-elevated: #1A1230;
+  --color-midnight-raised:   #251B40;
+  --color-midnight-border:   #2E2348;
+
+  /* Functional */
+  --color-success: #1E8E5C;
+  --color-warning: #C77700;
+  --color-error:   #C92638;
+
+  /* ── Semantic aliases · LIGHT theme defaults ── */
+  --canvas:         var(--color-paper-50);
+  --canvas-elev:    #FFFFFF;
+  --canvas-raised:  var(--color-paper-100);
+  --text-primary:   var(--color-ink-1000);
+  --text-secondary: var(--color-ink-700);
+  --text-muted:     var(--color-ink-500);
+  --border-subtle:  rgba(10, 10, 10, 0.08);
+  --border-default: rgba(10, 10, 10, 0.16);
+  --brand:          var(--color-violet-core);
+  --brand-hover:    var(--color-violet-hover);
+  --brand-active:   var(--color-violet-active);
+  --brand-wash:     var(--color-violet-50);
+  --accent:         var(--color-blue-core);
+  --accent-hover:   var(--color-blue-hover);
+  --accent-active:  var(--color-blue-active);
+  --focus-ring:     var(--color-blue-core);
+
+  /* Type stack */
+  --font-display: "Inter Tight", "Inter Display", "Söhne", system-ui, sans-serif;
+  --font-body:    "Inter Tight", "Söhne", "Inter", system-ui, sans-serif;
+  --font-mono:    "JetBrains Mono", "Berkeley Mono", ui-monospace, monospace;
+
+  /* Spacing · 4px base */
+  --space-1:4px; --space-2:8px; --space-3:12px; --space-4:16px;
+  --space-5:24px; --space-6:32px; --space-7:48px; --space-8:64px;
+  --space-9:96px; --space-10:160px; --space-11:240px;
+
+  /* Radius */
+  --radius-sm:4px; --radius-md:8px; --radius-lg:16px;
+  --radius-xl:24px; --radius-full:9999px;
+
+  /* Motion vocabulary */
+  --duration-micro:    120ms;
+  --duration-small:    240ms;
+  --duration-medium:   320ms;
+  --duration-large:    600ms;
+  --duration-narrative:1200ms;
+  --ease-default: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-enter:   cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-exit:    cubic-bezier(0.4, 0, 1, 1);
+  --stagger: 40ms;
+
+  /* Shadow */
+  --shadow-sm:   0 1px 2px rgba(15, 8, 32, 0.08);
+  --shadow-md:   0 4px 12px rgba(15, 8, 32, 0.10);
+  --shadow-lg:   0 12px 32px rgba(15, 8, 32, 0.14);
+  --shadow-ring: 0 0 0 4px rgba(4, 115, 194, 0.4);
+
+  /* Z-scale */
+  --z-base:0; --z-raised:10; --z-sticky:100;
+  --z-overlay:1000; --z-modal:2000; --z-toast:3000;
+
+  /* ─ Signature gradient (used at most ONCE on this page) ─ */
+  --gradient-signature: linear-gradient(
+    90deg,
+    #1A0E3B 0%,
+    #3D1E6E 30%,
+    #4B1B65 50%,
+    #2B3C8F 65%,
+    #0473C2 80%,
+    #0881CA 92%,
+    #0C4E8A 100%
+  );
+}
+
+/* ── DARK theme overrides ── */
+[data-theme="dark"] {
+  --canvas:         var(--color-midnight);
+  --canvas-elev:    var(--color-midnight-elevated);
+  --canvas-raised:  var(--color-midnight-raised);
+  --text-primary:   var(--color-paper-50);
+  --text-secondary: rgba(250, 250, 250, 0.7);
+  --text-muted:     rgba(250, 250, 250, 0.45);
+  --border-subtle:  rgba(250, 250, 250, 0.06);
+  --border-default: var(--color-midnight-border);
+  --brand:          var(--color-violet-lifted);
+  --brand-hover:    var(--color-violet-lifted-hover);
+  --brand-active:   var(--color-violet-lifted-active);
+  --brand-wash:     var(--color-violet-lifted-50);
+  --accent:         var(--color-blue-lifted);
+  --accent-hover:   var(--color-blue-lifted-hover);
+  --accent-active:  var(--color-blue-lifted-active);
+  --focus-ring:     var(--color-blue-lifted);
+  --shadow-sm:   0 1px 2px rgba(0, 0, 0, 0.5);
+  --shadow-md:   0 4px 12px rgba(0, 0, 0, 0.55);
+  --shadow-lg:   0 12px 32px rgba(0, 0, 0, 0.65);
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-micro:0ms; --duration-small:0ms; --duration-medium:0ms;
+    --duration-large:0ms; --duration-narrative:0ms;
+  }
+  *, *::before, *::after { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
+}
+
+/* ─────────────────────────────────────────────────────────────
+   RESET
+   ───────────────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: auto; }
+body {
+  background: var(--canvas);
+  color: var(--text-primary);
+  font: 400 15px/1.6 var(--font-body);
+  font-feature-settings: "ss01", "cv11", "calt";
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+  transition: background-color var(--duration-medium) var(--ease-default),
+              color var(--duration-medium) var(--ease-default);
+}
+img, svg, video { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+input { font: inherit; color: inherit; }
+::selection { background: var(--color-violet-100); color: var(--color-violet-active); }
+[data-theme="dark"] ::selection { background: var(--color-violet-lifted-100); color: var(--color-paper-50); }
+
+/* Focus rings */
+:focus { outline: none; }
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 4px;
+  border-radius: var(--radius-sm);
+}
+
+/* ─────────────────────────────────────────────────────────────
+   TYPOGRAPHY · 9-level scale
+   ───────────────────────────────────────────────────────────── */
+.display-xl, h1.hero {
+  font: 500 clamp(40px, 11vw, 144px) / 0.95 var(--font-display);
+  letter-spacing: -0.04em;
+}
+.display-lg {
+  font: 500 clamp(40px, 7.5vw, 96px) / 0.98 var(--font-display);
+  letter-spacing: -0.035em;
+}
+.display-md {
+  font: 500 clamp(34px, 5vw, 64px) / 1.02 var(--font-display);
+  letter-spacing: -0.03em;
+}
+.heading-1, h1 {
+  font: 500 clamp(28px, 3.4vw, 40px) / 1.1 var(--font-display);
+  letter-spacing: -0.02em;
+}
+.heading-2, h2 {
+  font: 500 clamp(22px, 2.4vw, 28px) / 1.2 var(--font-display);
+  letter-spacing: -0.015em;
+}
+.heading-3, h3 {
+  font: 500 clamp(18px, 1.8vw, 20px) / 1.3 var(--font-display);
+  letter-spacing: -0.01em;
+}
+.body-lg { font: 400 clamp(15px, 1.4vw, 18px) / 1.55 var(--font-body); letter-spacing: -0.005em; }
+.body-md { font: 400 15px/1.6 var(--font-body); }
+.caption, .mono {
+  font: 500 12px / 1.4 var(--font-mono);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* ─────────────────────────────────────────────────────────────
+   LAYOUT PRIMITIVES
+   ───────────────────────────────────────────────────────────── */
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding-inline: 20px;
+}
+@media (min-width: 768px)  { .container { padding-inline: 32px; } }
+@media (min-width: 1024px) { .container { padding-inline: 80px; } }
+
+.section { padding-block: 64px; }
+@media (min-width: 768px)  { .section { padding-block: 96px; } }
+@media (min-width: 1024px) { .section { padding-block: 160px; } }
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-secondary);
+}
+.eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 24px;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.5;
+}
+
+/* ─────────────────────────────────────────────────────────────
+   CURSOR (desktop only, hover:hover + pointer:fine ≥ 1024px)
+   ───────────────────────────────────────────────────────────── */
+.cursor {
+  position: fixed;
+  top: 0; left: 0;
+  width: 14px; height: 14px;
+  border-radius: 50%;
+  background: var(--brand);
+  box-shadow: 0 0 0 1.5px var(--canvas), 0 2px 12px rgba(0,0,0,0.25);
+  pointer-events: none;
+  z-index: 9000;
+  transform: translate(-50%, -50%);
+  transition:
+    width var(--duration-small) var(--ease-default),
+    height var(--duration-small) var(--ease-default),
+    background var(--duration-small) var(--ease-default),
+    box-shadow var(--duration-small) var(--ease-default);
+  display: none;
+}
+.cursor__label {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--color-paper-50);
+  font: 500 10px/1 var(--font-mono);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  opacity: 0;
+  transition: opacity var(--duration-small) var(--ease-default);
+}
+.cursor.is-hovering {
+  width: 36px; height: 36px;
+  background: var(--brand);
+  box-shadow: 0 0 0 1.5px var(--canvas), 0 4px 18px rgba(61, 30, 110, 0.35);
+  opacity: 0.92;
+}
+.cursor.is-hovering .cursor__label { opacity: 1; }
+.cursor.is-view { background: var(--brand); }
+.cursor.is-drag { background: var(--accent); }
+.cursor.is-hovering .cursor__label { font-size: 9px; }
+@media (hover: hover) and (pointer: fine) {
+  @media (min-width: 1024px) {
+    .cursor { display: block; }
+    html, body, a, button { cursor: none; }
+  }
+}
+
+/* ─────────────────────────────────────────────────────────────
+   COMPONENT · BUTTON (primary / secondary / ghost)
+   ───────────────────────────────────────────────────────────── */
+.btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  height: 48px;
+  padding-inline: 24px;
+  border-radius: var(--radius-full);
+  font: 500 15px/1 var(--font-display);
+  letter-spacing: -0.005em;
+  white-space: nowrap;
+  overflow: hidden;
+  isolation: isolate;
+  transition:
+    transform var(--duration-small) var(--ease-default),
+    color var(--duration-small) var(--ease-default);
+  will-change: transform;
+}
+.btn__label { position: relative; z-index: 2; transition: transform var(--duration-small) var(--ease-default); }
+.btn__arrow { display: inline-block; transition: transform var(--duration-medium) var(--ease-default); }
+
+.btn--primary {
+  background: var(--brand);
+  color: var(--canvas-elev);
+}
+.btn--primary::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--brand-active);
+  clip-path: circle(0 at var(--mx, 50%) var(--my, 50%));
+  transition: clip-path var(--duration-medium) var(--ease-default);
+  z-index: 1;
+}
+.btn--primary:hover::before { clip-path: circle(140% at var(--mx, 50%) var(--my, 50%)); }
+.btn--primary:hover .btn__arrow { transform: translateX(8px); }
+.btn--primary:active { transform: scale(0.96); }
+
+.btn--secondary {
+  background: transparent;
+  color: var(--brand);
+  border: 1px solid var(--brand);
+}
+.btn--secondary:hover { background: var(--brand-wash); }
+
+.btn--ghost {
+  padding-inline: 0;
+  height: auto;
+  background: transparent;
+  color: var(--text-primary);
+  border-radius: 0;
+  border-bottom: 1px solid transparent;
+}
+.btn--ghost .btn__label { padding-bottom: 4px; position: relative; }
+.btn--ghost .btn__label::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 100%; bottom: 0;
+  height: 1px;
+  background: var(--accent);
+  transition: right var(--duration-medium) var(--ease-default);
+}
+.btn--ghost:hover .btn__label::after { right: 0; }
+.btn--ghost:hover .btn__arrow { transform: translateX(6px); }
+
+/* ─────────────────────────────────────────────────────────────
+   SPLIT-TEXT REVEAL (stagger-text primitive · §19.4)
+   ───────────────────────────────────────────────────────────── */
+.split { display: inline; }
+.split .word {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: top;
+}
+.split .word-inner {
+  display: inline-block;
+  transform: translateY(110%);
+  opacity: 0;
+  transition:
+    transform var(--duration-narrative) var(--ease-enter),
+    opacity var(--duration-narrative) var(--ease-enter);
+  transition-delay: var(--d, 0ms);
+}
+.split.is-in .word-inner {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/* fade-up primitive */
+.fade-up {
+  opacity: 0;
+  transform: translateY(32px);
+  transition:
+    opacity var(--duration-large) var(--ease-enter),
+    transform var(--duration-large) var(--ease-enter);
+  transition-delay: var(--d, 0ms);
+}
+.fade-up.is-in { opacity: 1; transform: translateY(0); }
+
+/* mask-reveal — clip-path on a single block */
+.mask {
+  clip-path: inset(0 0 100% 0);
+  transition: clip-path var(--duration-narrative) var(--ease-enter);
+}
+.mask.is-in { clip-path: inset(0 0 0% 0); }
+
+/* ─────────────────────────────────────────────────────────────
+   INTRO LOADER · first session only (sessionStorage gated)
+   ───────────────────────────────────────────────────────────── */
+.loader {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  background: var(--color-midnight);
+  color: var(--color-paper-50);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+.loader__inner {
+  display: grid;
+  gap: 32px;
+  place-items: center;
+  width: min(560px, 86vw);
+}
+.loader__wordmark {
+  font: 500 clamp(40px, 7vw, 72px) / 1 var(--font-display);
+  letter-spacing: -0.04em;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+.loader__wordmark-mark {
+  height: clamp(64px, 9vw, 100px);
+  width: auto;
+  display: block;
+  animation: loader-wave-breathe 2.4s ease-in-out infinite alternate;
+}
+@keyframes loader-wave-breathe {
+  from { transform: scale(0.96); opacity: 0.85; }
+  to   { transform: scale(1.04); opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .loader__wordmark-mark { animation: none; }
+}
+.loader__wordmark-text {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 4px;
+}
+.loader__wordmark-text .accent { color: var(--color-violet-lifted); }
+.loader__counter {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+  font: 500 14px/1 var(--font-mono);
+  letter-spacing: 0.06em;
+}
+.loader__digits {
+  display: inline-flex;
+  align-items: baseline;
+}
+.digit {
+  display: inline-block;
+  width: 0.6ch;
+  height: 1em;
+  overflow: hidden;
+  position: relative;
+  vertical-align: baseline;
+}
+.digit__strip {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+  transition: transform 800ms cubic-bezier(0.65, 0, 0.35, 1);
+  will-change: transform;
+}
+.digit__strip span { height: 1em; display: block; }
+.loader__line {
+  width: 240px;
+  height: 1px;
+  background: var(--gradient-signature);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 2s cubic-bezier(0.65, 0, 0.35, 1);
+}
+.loader.is-active .loader__line { transform: scaleX(1); }
+
+.loader__curtain {
+  position: absolute;
+  inset: 0;
+  background: var(--color-violet-core);
+  transform: translateY(100%);
+  transition: transform 420ms cubic-bezier(0.65, 0, 0.35, 1);
+}
+.loader.is-curtaining .loader__inner {
+  opacity: 0;
+  transition: opacity 220ms ease-out;
+}
+.loader.is-curtaining .loader__curtain { transform: translateY(0); }
+
+.loader {
+  transition: transform 520ms cubic-bezier(0.4, 0, 1, 1);
+  will-change: transform;
+}
+.loader.is-exit { transform: translateY(-100%); }
+.loader.is-gone { display: none; }
+
+/* ─────────────────────────────────────────────────────────────
+   NAVIGATION · 80px → 60px compressed after 120px scroll
+   ───────────────────────────────────────────────────────────── */
+.nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: var(--z-sticky);
+  height: 80px;
+  display: flex;
+  align-items: center;
+  transition: height var(--duration-medium) var(--ease-default);
+}
+.nav::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: color-mix(in srgb, var(--canvas) 80%, transparent);
+  backdrop-filter: blur(0px);
+  -webkit-backdrop-filter: blur(0px);
+  opacity: 0;
+  transition: opacity var(--duration-medium) var(--ease-default),
+              backdrop-filter var(--duration-medium) var(--ease-default);
+}
+.nav.is-stuck {
+  height: 60px;
+}
+.nav.is-stuck::before {
+  opacity: 1;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+.nav__row {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding-inline: 20px;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 16px;
+}
+@media (min-width: 768px)  { .nav__row { padding-inline: 32px; } }
+@media (min-width: 1024px) { .nav__row { padding-inline: 80px; } }
+
+.brand {
+  font: 500 18px/1 var(--font-display);
+  letter-spacing: -0.03em;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.brand__mark {
+  height: 26px;
+  width: auto;
+  display: block;
+  transition: transform var(--duration-small) var(--ease-default);
+}
+.brand:hover .brand__mark { transform: scale(1.06); }
+.brand__mark--white { display: none; }
+[data-theme="dark"] .brand__mark--color { display: none; }
+[data-theme="dark"] .brand__mark--white { display: block; }
+.brand__text {
+  display: inline-flex;
+  align-items: baseline;
+}
+.brand__text em {
+  font-style: normal;
+  color: var(--text-muted);
+  font-weight: 400;
+}
+
+.nav__links {
+  display: none;
+  list-style: none;
+  align-items: center;
+  gap: 32px;
+}
+.nav__links a {
+  position: relative;
+  font: 500 14px/1 var(--font-display);
+  letter-spacing: -0.005em;
+  color: var(--text-primary);
+  padding-block: 8px;
+  transition: transform var(--duration-small) var(--ease-default);
+}
+.nav__links a::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 100%; bottom: 2px;
+  height: 1px;
+  background: var(--accent);
+  transition: right var(--duration-medium) var(--ease-default);
+}
+.nav__links a:hover::after { right: 0; }
+/* Current page indicator */
+.nav__links a[aria-current="page"] { color: var(--brand); }
+.nav__links a[aria-current="page"]::after { right: 0; }
+/* Soon · pages not yet built · muted but still clickable */
+.nav__links a[data-soon],
+.drawer__links a[data-soon],
+.footer__col a[data-soon] {
+  color: var(--text-muted);
+  position: relative;
+}
+.nav__links a[data-soon]::before,
+.drawer__links a[data-soon]::before {
+  content: "soon";
+  position: absolute;
+  top: -10px; right: -22px;
+  font: 500 9px/1 var(--font-mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  opacity: 0.6;
+  padding: 2px 4px;
+  border: 1px solid currentColor;
+  pointer-events: none;
+}
+@media (min-width: 1024px) { .nav__links { display: flex; } }
+
+.nav__right {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+}
+.nav__cta {
+  display: none;
+  height: 40px;
+  padding-inline: 18px;
+  border-radius: var(--radius-full);
+  background: var(--brand);
+  color: var(--canvas-elev);
+  font: 500 13px/1 var(--font-display);
+  letter-spacing: -0.005em;
+  align-items: center;
+}
+@media (min-width: 1024px) { .nav__cta { display: inline-flex; } }
+
+/* Theme toggle */
+.theme-toggle {
+  width: 40px; height: 40px;
+  border-radius: var(--radius-full);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  transition: background var(--duration-small) var(--ease-default);
+}
+.theme-toggle:hover { background: var(--brand-wash); }
+.theme-toggle svg { width: 18px; height: 18px; stroke: currentColor; }
+.theme-toggle .sun { display: none; }
+.theme-toggle .moon { display: block; }
+[data-theme="dark"] .theme-toggle .sun { display: block; }
+[data-theme="dark"] .theme-toggle .moon { display: none; }
+
+/* Mobile hamburger */
+.hamburger {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 40px; height: 40px;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-full);
+}
+.hamburger span {
+  display: block;
+  width: 18px;
+  height: 1.5px;
+  background: var(--text-primary);
+  transition: transform var(--duration-medium) var(--ease-default),
+              opacity var(--duration-small) var(--ease-default);
+}
+@media (min-width: 1024px) { .hamburger { display: none; } }
+.nav__left { display: flex; align-items: center; }
+@media (min-width: 1024px) { .nav__left { gap: 0; } }
+
+/* Mobile drawer */
+.drawer {
+  position: fixed;
+  inset: 0 0 0 12%;
+  background: var(--canvas);
+  z-index: 9500;
+  padding: 96px 32px 32px;
+  transform: translateX(100%);
+  transition: transform var(--duration-medium) var(--ease-default);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.drawer.is-open { transform: translateX(0); }
+.drawer__close {
+  position: absolute;
+  top: 24px; right: 24px;
+  width: 40px; height: 40px;
+  border-radius: var(--radius-full);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.drawer__links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.drawer__links a {
+  font: 500 clamp(28px, 7vw, 40px) / 1.1 var(--font-display);
+  letter-spacing: -0.02em;
+  padding-block: 6px;
+  display: block;
+}
+.drawer__meta {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+@media (min-width: 1024px) { .drawer { display: none; } }
+
+/* ─────────────────────────────────────────────────────────────
+   HERO
+   ───────────────────────────────────────────────────────────── */
+.hero {
+  padding-top: calc(80px + 32px);
+  padding-bottom: 0;
+  position: relative;
+  isolation: isolate;
+}
+@media (min-width: 768px) { .hero { padding-top: calc(80px + 64px); } }
+@media (min-width: 1024px) { .hero { padding-top: calc(80px + 96px); } }
+
+/* Hero video · sits BEHIND text, full-bleed. Real video element with
+   object-fit: cover and a fade overlay so headline + copy stay readable. */
+.hero__video {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  z-index: -1;
+  pointer-events: none;
+}
+.hero__video-inner {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(1.05) contrast(1.02);
+}
+/* Editorial fade overlay — keeps the headline + support copy readable */
+.hero__video::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 100% at 50% 0%, var(--canvas) 12%, transparent 60%),
+    linear-gradient(180deg,
+      var(--canvas) 0%,
+      color-mix(in srgb, var(--canvas) 90%, transparent) 16%,
+      color-mix(in srgb, var(--canvas) 62%, transparent) 45%,
+      color-mix(in srgb, var(--canvas) 72%, transparent) 75%,
+      var(--canvas) 100%);
+  pointer-events: none;
+}
+/* Subtle film grain on top of everything */
+.hero__video::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(0,0,0,0.06) 1px, transparent 1.2px);
+  background-size: 3px 3px;
+  mix-blend-mode: multiply;
+  opacity: 0.4;
+  pointer-events: none;
+}
+[data-theme="dark"] .hero__video::before { mix-blend-mode: screen; opacity: 0.25; }
+
+.hero__eyebrow-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 32px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+.hero__eyebrow-row .right { color: var(--text-muted); }
+@media (min-width: 1024px) { .hero__eyebrow-row { margin-bottom: 64px; } }
+
+.hero__headline {
+  position: relative;
+  max-width: 18ch;
+}
+/* Gradient word — applied both to the static span AND the split-text inner
+   (because background-clip: text needs to be on the glyph-bearing element) */
+.gradient-word,
+.gradient-word .word-inner {
+  background: var(--gradient-signature);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+.hero__support {
+  margin-top: 32px;
+  max-width: 52ch;
+  color: var(--text-secondary);
+}
+@media (min-width: 1024px) {
+  .hero__support { margin-top: 48px; max-width: 44ch; }
+}
+.hero__ctas {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  margin-top: 32px;
+}
+@media (min-width: 768px) { .hero__ctas { flex-direction: row; align-items: center; gap: 24px; margin-top: 48px; } }
+
+/* Signature gradient strip — the hero device, used ONCE on this page */
+.hero__signature {
+  margin-top: 64px;
+  position: relative;
+  isolation: isolate;
+}
+@media (min-width: 1024px) { .hero__signature { margin-top: 120px; } }
+
+.hero__signature-strip {
+  height: 6px;
+  background: var(--gradient-signature);
+  width: 100%;
+  position: relative;
+  z-index: 1;
+}
+.hero__signature-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-block: 16px;
+  color: var(--text-secondary);
+}
+.hero__signature-meta .dots {
+  flex: 1 0 auto;
+  height: 1px;
+  background: var(--border-subtle);
+  margin-inline: 16px;
+  min-width: 24px;
+}
+
+/* ─────────────────────────────────────────────────────────────
+/* ─────────────────────────────────────────────────────────────
+   MARQUEE · editorial infinite loop
+   ───────────────────────────────────────────────────────────── */
+.marquee {
+  position: relative;
+  overflow: hidden;
+  border-block: 1px solid var(--border-subtle);
+  padding-block: 28px;
+  background: var(--canvas-elev);
+}
+.marquee--inverse {
+  background: var(--color-ink-1000);
+  color: var(--color-paper-50);
+  border-color: var(--color-ink-1000);
+}
+[data-theme="dark"] .marquee--inverse {
+  background: var(--color-paper-50);
+  color: var(--color-ink-1000);
+  border-color: var(--color-paper-50);
+}
+
+.marquee__track {
+  display: flex;
+  gap: 48px;
+  align-items: center;
+  animation: marquee-scroll 48s linear infinite;
+  white-space: nowrap;
+  width: max-content;
+}
+.marquee--inverse .marquee__track {
+  animation-duration: 56s;
+  animation-direction: reverse;
+}
+.marquee:hover .marquee__track { animation-play-state: paused; }
+
+/* Each item is a unit: index badge + word */
+.marquee__item {
+  font: 500 clamp(34px, 5vw, 64px) / 1 var(--font-display);
+  letter-spacing: -0.03em;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 16px;
+  color: inherit;
+}
+.marquee__item .idx {
+  font: 500 11px / 1 var(--font-mono);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  opacity: 0.55;
+  padding: 4px 8px;
+  border: 1px solid currentColor;
+  align-self: center;
+  transform: translateY(-2px);
+}
+/* Outline-style words for rhythm — every other item */
+.marquee__item.is-outline {
+  -webkit-text-fill-color: transparent;
+  -webkit-text-stroke: 1px currentColor;
+  color: transparent;
+}
+/* Inside outline items, restore the badge so it stays readable */
+.marquee__item.is-outline .idx {
+  -webkit-text-fill-color: initial;
+  -webkit-text-stroke: 0;
+  color: var(--text-primary);
+}
+.marquee--inverse .marquee__item.is-outline .idx { color: var(--color-paper-50); }
+[data-theme="dark"] .marquee--inverse .marquee__item.is-outline .idx { color: var(--color-ink-1000); }
+
+/* Glyph dividers between items, rotating set */
+.marquee__glyph {
+  font: 500 clamp(28px, 4vw, 48px) / 1 var(--font-display);
+  display: inline-flex;
+  align-items: center;
+  color: var(--brand);
+  flex-shrink: 0;
+  animation: glyph-spin 12s linear infinite;
+}
+.marquee--inverse .marquee__glyph { color: var(--color-violet-lifted); }
+[data-theme="dark"] .marquee--inverse .marquee__glyph { color: var(--color-violet-core); }
+.marquee__glyph.g-asterisk { animation-duration: 8s; }
+.marquee__glyph.g-diamond  { animation-duration: 14s; animation-direction: reverse; }
+.marquee__glyph.g-dot      { animation: glyph-pulse 2.2s ease-in-out infinite alternate; }
+.marquee__glyph.g-arrow    { animation: glyph-nudge 1.8s ease-in-out infinite alternate; }
+
+@keyframes glyph-spin {
+  to { transform: rotate(360deg); }
+}
+@keyframes glyph-pulse {
+  from { transform: scale(0.7); opacity: 0.5; }
+  to   { transform: scale(1.1); opacity: 1; }
+}
+@keyframes glyph-nudge {
+  from { transform: translateX(-4px); }
+  to   { transform: translateX(6px); }
+}
+
+@keyframes marquee-scroll {
+  to { transform: translateX(-50%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .marquee__track,
+  .marquee__glyph { animation: none; }
+}
+
+/* ─────────────────────────────────────────────────────────────
+   THE PROMISE · sticky horizontal scroll
+   ───────────────────────────────────────────────────────────── */
+.promise {
+  background: var(--canvas);
+}
+.promise__intro {
+  padding-block: 64px;
+}
+@media (min-width: 768px)  { .promise__intro { padding-block: 96px; } }
+@media (min-width: 1024px) { .promise__intro { padding-block: 160px 96px; } }
+
+.promise__intro .heading {
+  max-width: 16ch;
+}
+.promise__intro .lead {
+  margin-top: 24px;
+  color: var(--text-secondary);
+  max-width: 48ch;
+}
+
+/* Desktop horizontal-scroll pin */
+.promise__pin {
+  display: none;
+}
+@media (min-width: 1024px) {
+  .promise__pin {
+    display: block;
+    position: relative;
+    height: 300vh;
+  }
+  .promise__sticky {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow: hidden;
+  }
+  .promise__track {
+    display: flex;
+    height: 100%;
+    width: 300vw;
+    will-change: transform;
+  }
+}
+
+/* Mobile/tablet vertical scroll-snap stack */
+.promise__stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-bottom: 64px;
+}
+@media (min-width: 1024px) {
+  .promise__stack { display: none; }
+}
+
+.panel {
+  flex: 0 0 100%;
+  height: 100vh;
+  min-height: 580px;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  padding: 32px 20px;
+  position: relative;
+  overflow: hidden;
+}
+@media (min-width: 768px)  { .panel { padding: 48px 32px; } }
+@media (min-width: 1024px) { .panel { padding: 80px; height: 100%; min-height: 100vh; flex: 0 0 100vw; width: 100vw; } }
+
+.panel--sound { background: var(--color-violet-core); color: var(--color-paper-50); }
+.panel--frame { background: var(--color-midnight); color: var(--color-paper-50); }
+.panel--visual { background: var(--color-ink-1000); color: var(--color-paper-50); }
+[data-theme="dark"] .panel--sound { background: var(--color-violet-lifted); color: var(--color-paper-50); }
+[data-theme="dark"] .panel--frame { background: var(--color-midnight-elevated); color: var(--color-paper-50); }
+[data-theme="dark"] .panel--visual { background: var(--color-midnight-raised); color: var(--color-paper-50); }
+
+/* Panel video · real ambient loop behind text + motif on each discipline panel.
+   The video sits at z:0, a branded tint overlay brings it to the panel's color
+   identity, and the motif/text sit above. */
+.panel__video {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  z-index: 0;
+  pointer-events: none;
+}
+.panel__video-inner {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(1.05) contrast(1.02);
+}
+/* Branded tint overlay — pulls each video toward the panel's signature color */
+.panel__video::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.panel--sound .panel__video::after {
+  background:
+    linear-gradient(135deg,
+      color-mix(in srgb, #1A0E3B 86%, transparent) 0%,
+      color-mix(in srgb, #3D1E6E 72%, transparent) 50%,
+      color-mix(in srgb, #2B3C8F 76%, transparent) 100%);
+  mix-blend-mode: multiply;
+}
+.panel--frame .panel__video::after {
+  background:
+    linear-gradient(180deg,
+      rgba(15, 8, 32, 0.55) 0%,
+      rgba(15, 8, 32, 0.30) 50%,
+      rgba(15, 8, 32, 0.65) 100%);
+}
+.panel--visual .panel__video::after {
+  background:
+    linear-gradient(180deg,
+      rgba(10, 10, 10, 0.62) 0%,
+      rgba(10, 10, 10, 0.38) 50%,
+      rgba(10, 10, 10, 0.70) 100%);
+}
+[data-theme="dark"] .panel--frame .panel__video::after,
+[data-theme="dark"] .panel--visual .panel__video::after { opacity: 0.85; }
+
+@media (prefers-reduced-motion: reduce) {
+  .panel__video-inner { filter: none; }
+}
+
+/* All panel content must sit above the video */
+.panel__num, .panel__title, .panel__meta, .panel__motif { position: relative; z-index: 2; }
+/* Motif overlays the video — dial down opacity since the video carries the weight */
+.panel--sound .panel__motif,
+.panel--frame .panel__motif,
+.panel--visual .panel__motif { z-index: 1; opacity: 0.18; }
+
+.panel__num {
+  font: 500 12px/1 var(--font-mono);
+  letter-spacing: 0.08em;
+  opacity: 0.7;
+}
+.panel__title {
+  font: 500 clamp(48px, 9vw, 144px) / 0.95 var(--font-display);
+  letter-spacing: -0.04em;
+  margin-block: auto;
+}
+.panel__meta {
+  display: grid;
+  gap: 16px;
+}
+@media (min-width: 768px)  {
+  .panel__meta { grid-template-columns: 1fr 1fr; gap: 32px; align-items: end; }
+}
+.panel__copy { max-width: 42ch; font: 400 clamp(15px, 1.4vw, 18px)/1.55 var(--font-body); }
+.panel__divisions {
+  font: 500 12px/1 var(--font-mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.panel__divisions span { opacity: 0.5; }
+.panel__divisions span.is-active { opacity: 1; }
+.panel__divisions span.is-active::before { content: "→ "; }
+
+/* Discipline motifs */
+.panel__motif {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.4;
+}
+
+/* Waveform (Sound) */
+.motif-waveform {
+  display: grid;
+  align-content: end;
+  grid-auto-flow: column;
+  gap: 6px;
+  padding: 0 80px 200px;
+  height: 100%;
+  align-items: end;
+}
+.motif-waveform .bar {
+  width: 4px;
+  background: currentColor;
+  animation: wave-pulse 1.4s ease-in-out infinite alternate;
+  border-radius: 2px;
+  opacity: 0.6;
+}
+@keyframes wave-pulse {
+  from { transform: scaleY(0.2); }
+  to   { transform: scaleY(1); }
+}
+
+/* Video grid (Frame) */
+.motif-grid {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  grid-auto-rows: 1fr;
+  gap: 4px;
+  padding: 32px;
+}
+.motif-grid > div {
+  background: currentColor;
+  opacity: 0.04;
+}
+.motif-grid > div:nth-child(3n) { opacity: 0.12; }
+.motif-grid > div:nth-child(7n) { opacity: 0.18; }
+
+/* Type specimen (Visual) */
+.motif-type {
+  position: absolute;
+  inset: 0;
+  font: 500 clamp(80px, 16vw, 320px) / 1 var(--font-display);
+  letter-spacing: -0.06em;
+  display: grid;
+  align-content: center;
+  padding-inline: 40px;
+  opacity: 0.06;
+  pointer-events: none;
+}
+
+/* ─────────────────────────────────────────────────────────────
+   FOUNDATION PACK TEASER · 5/12 + 7/12 split
+   ───────────────────────────────────────────────────────────── */
+.foundation {
+  border-top: 1px solid var(--border-subtle);
+}
+.foundation__grid {
+  display: grid;
+  gap: 32px;
+}
+@media (min-width: 1024px) {
+  .foundation__grid {
+    grid-template-columns: 5fr 7fr;
+    gap: 80px;
+    align-items: start;
+  }
+}
+.foundation__left h2 {
+  margin-top: 24px;
+  max-width: 14ch;
+}
+.foundation__cta { margin-top: 32px; }
+.foundation__right .lead {
+  color: var(--text-secondary);
+  margin-bottom: 32px;
+  max-width: 56ch;
+}
+.foundation__list {
+  list-style: none;
+  display: grid;
+  gap: 0;
+  border-top: 1px solid var(--border-subtle);
+}
+.foundation__list li {
+  display: grid;
+  grid-template-columns: 56px 1fr auto;
+  gap: 16px;
+  align-items: baseline;
+  padding-block: 20px;
+  border-bottom: 1px solid var(--border-subtle);
+  font: 500 clamp(18px, 1.8vw, 20px) / 1.3 var(--font-display);
+  letter-spacing: -0.01em;
+  transition: padding-left var(--duration-medium) var(--ease-default),
+              color var(--duration-small) var(--ease-default);
+}
+.foundation__list li:hover { padding-left: 12px; color: var(--brand); }
+.foundation__list li .idx {
+  font: 500 12px/1.4 var(--font-mono);
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+}
+.foundation__list li .meta {
+  font: 500 12px/1.4 var(--font-mono);
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  text-transform: uppercase;
+}
+
+/* ─────────────────────────────────────────────────────────────
+   SELECTED WORK · 4:5 tiles, asymmetric 12-col on desktop
+   ───────────────────────────────────────────────────────────── */
+.work__head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  margin-bottom: 48px;
+}
+.work__head h2 { max-width: 14ch; }
+
+.work__grid {
+  display: grid;
+  gap: 16px;
+}
+@media (min-width: 768px)  { .work__grid { grid-template-columns: 1fr 1fr; gap: 24px; } }
+@media (min-width: 1024px) {
+  .work__grid {
+    grid-template-columns: repeat(12, 1fr);
+    gap: 32px;
+  }
+  .work__tile:nth-child(1) { grid-column: span 7; }
+  .work__tile:nth-child(2) { grid-column: span 5; }
+  /* Foundation Pack · full-width hero tile, wider aspect for the flagship */
+  .work__tile:nth-child(3) { grid-column: span 12; aspect-ratio: 16 / 9; }
+}
+
+.work__tile {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  cursor: pointer;
+  background: var(--canvas-raised);
+  isolation: isolate;
+}
+.work__tile-cover {
+  position: absolute;
+  inset: 0;
+  transition: transform var(--duration-narrative) var(--ease-default);
+  will-change: transform;
+  overflow: hidden;
+}
+.work__tile-cover > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.work__tile:hover .work__tile-cover { transform: scale(1.04); }
+.work__tile-cover.is-gradient {
+  background: var(--gradient-signature);
+}
+.work__tile-cover.is-ink {
+  background: var(--color-ink-1000);
+}
+[data-theme="dark"] .work__tile-cover.is-ink { background: var(--color-midnight-elevated); }
+.work__tile-cover.is-paper {
+  background: var(--color-paper-100);
+}
+[data-theme="dark"] .work__tile-cover.is-paper { background: var(--color-midnight-raised); }
+
+.work__tile-typo {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font: 500 clamp(48px, 10vw, 120px) / 1 var(--font-display);
+  letter-spacing: -0.04em;
+  color: var(--canvas-elev);
+  text-align: center;
+  padding: 16px;
+  mix-blend-mode: difference;
+  opacity: 0.92;
+}
+.work__tile-cover.is-paper + .work__tile-typo { color: var(--color-ink-900); mix-blend-mode: normal; }
+[data-theme="dark"] .work__tile-cover.is-paper + .work__tile-typo { color: var(--color-paper-50); mix-blend-mode: difference; }
+
+.work__tile-meta {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 24px;
+  display: grid;
+  gap: 6px;
+  color: var(--color-paper-50);
+  z-index: 2;
+}
+.work__tile-meta::before {
+  content: "";
+  position: absolute;
+  inset: -40px 0 0 0;
+  background: linear-gradient(to top,
+    rgba(0,0,0,0.78) 0%,
+    rgba(0,0,0,0.55) 35%,
+    rgba(0,0,0,0.20) 70%,
+    transparent 100%);
+  z-index: -1;
+  pointer-events: none;
+}
+.work__tile-meta .eyebrow { color: rgba(250,250,250,0.85); }
+.work__tile-meta .eyebrow::before { background: rgba(250,250,250,0.6); }
+.work__tile-title {
+  font: 500 clamp(20px, 2.2vw, 24px) / 1.2 var(--font-display);
+  letter-spacing: -0.015em;
+  transition: transform var(--duration-medium) var(--ease-default);
+}
+.work__tile:hover .work__tile-title { transform: translateY(-12px); }
+.work__tile-outcome {
+  color: rgba(250,250,250,0.7);
+  font-size: 13px;
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity var(--duration-medium) var(--ease-default),
+              transform var(--duration-medium) var(--ease-default);
+}
+.work__tile:hover .work__tile-outcome { opacity: 1; transform: translateY(0); }
+
+/* ─────────────────────────────────────────────────────────────
+   HOW WE WORK · 4-step horizontal sequence with odometers
+   ───────────────────────────────────────────────────────────── */
+.how__steps {
+  display: grid;
+  gap: 0;
+  border-top: 1px solid var(--border-subtle);
+}
+@media (min-width: 1024px) {
+  .how__steps {
+    grid-template-columns: repeat(4, 1fr);
+    border-top: 1px solid var(--border-subtle);
+  }
+}
+
+.step {
+  padding-block: 32px;
+  display: grid;
+  gap: 16px;
+  border-bottom: 1px solid var(--border-subtle);
+  position: relative;
+}
+@media (min-width: 1024px) {
+  .step {
+    padding: 48px 32px 48px 0;
+    border-bottom: 0;
+    border-right: 1px solid var(--border-subtle);
+  }
+  .step:last-child { border-right: 0; padding-right: 0; }
+}
+.step__num {
+  font: 500 clamp(56px, 6vw, 80px) / 0.95 var(--font-display);
+  letter-spacing: -0.03em;
+  color: var(--brand);
+  display: inline-flex;
+}
+.step__num .digit { width: 1ch; height: 1em; }
+.step__title { font: 500 20px / 1.3 var(--font-display); letter-spacing: -0.01em; }
+.step__copy { color: var(--text-secondary); max-width: 32ch; }
+
+/* ─────────────────────────────────────────────────────────────
+   JOURNAL TEASER · 3 most recent posts
+   ───────────────────────────────────────────────────────────── */
+.journal__head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  margin-bottom: 48px;
+}
+.journal__grid {
+  display: grid;
+  gap: 24px;
+}
+@media (min-width: 768px)  { .journal__grid { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 1024px) { .journal__grid { grid-template-columns: repeat(3, 1fr); gap: 32px; } }
+
+.post {
+  display: grid;
+  gap: 16px;
+  cursor: pointer;
+}
+.post__cover {
+  aspect-ratio: 16/9;
+  overflow: hidden;
+  background: var(--canvas-raised);
+  position: relative;
+}
+.post__cover-inner {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  transition: transform var(--duration-narrative) var(--ease-default);
+}
+.post:hover .post__cover-inner { transform: scale(1.06); }
+.post__cover-inner.is-violet { background: var(--brand); color: var(--canvas-elev); }
+.post__cover-inner.is-ink { background: var(--color-ink-1000); color: var(--color-paper-50); }
+[data-theme="dark"] .post__cover-inner.is-ink { background: var(--color-midnight-elevated); }
+.post__cover-inner.is-paper { background: var(--color-paper-100); color: var(--color-ink-1000); }
+[data-theme="dark"] .post__cover-inner.is-paper { background: var(--color-midnight-raised); color: var(--color-paper-50); }
+.post__cover-typo {
+  font: 500 clamp(28px, 4vw, 48px) / 1 var(--font-display);
+  letter-spacing: -0.03em;
+  padding: 24px;
+  text-align: center;
+}
+.post__cat { display: flex; gap: 16px; align-items: center; color: var(--text-muted); }
+.post__title { font: 500 clamp(20px, 2vw, 22px) / 1.25 var(--font-display); letter-spacing: -0.01em; }
+.post__title-inner { background-image: linear-gradient(currentColor, currentColor); background-repeat: no-repeat; background-size: 0% 1px; background-position: 0 100%; transition: background-size var(--duration-medium) var(--ease-default); padding-bottom: 2px; }
+.post:hover .post__title-inner { background-size: 100% 1px; }
+
+/* ─────────────────────────────────────────────────────────────
+   CLOSING CTA · full-width Violet Core surface
+   ───────────────────────────────────────────────────────────── */
+.closing {
+  background: var(--brand);
+  color: var(--canvas-elev);
+  margin-top: 64px;
+}
+[data-theme="dark"] .closing { color: var(--color-midnight); }
+@media (min-width: 1024px) { .closing { margin-top: 160px; } }
+
+.closing__inner {
+  display: grid;
+  gap: 32px;
+  align-items: end;
+}
+@media (min-width: 1024px) {
+  .closing__inner { grid-template-columns: 8fr 4fr; gap: 80px; }
+}
+.closing h2 { max-width: 16ch; }
+.closing__support { color: rgba(255,255,255,0.7); max-width: 48ch; }
+[data-theme="dark"] .closing__support { color: rgba(15, 8, 32, 0.7); }
+
+.closing .btn--primary {
+  background: var(--canvas-elev);
+  color: var(--brand);
+}
+.closing .btn--primary::before {
+  background: var(--canvas);
+}
+[data-theme="dark"] .closing .btn--primary {
+  background: var(--color-midnight);
+  color: var(--brand);
+}
+[data-theme="dark"] .closing .btn--primary::before { background: var(--color-midnight-elevated); }
+
+/* ─────────────────────────────────────────────────────────────
+   FOOTER · 4-col grid desktop, 1-col mobile
+   ───────────────────────────────────────────────────────────── */
+.footer {
+  background: var(--canvas);
+  color: var(--text-primary);
+  border-top: 1px solid var(--border-subtle);
+}
+.footer__top {
+  padding-block: 64px 48px;
+  display: grid;
+  gap: 48px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+@media (min-width: 1024px) {
+  .footer__top {
+    grid-template-columns: 1.5fr 1fr 1fr 1fr 1fr;
+    padding-block: 96px;
+    gap: 64px;
+  }
+}
+.footer__mark {
+  display: block;
+  margin-bottom: 24px;
+}
+.footer__mark img { height: 52px; width: auto; display: block; }
+.footer__mark--white { display: none; }
+[data-theme="dark"] .footer__mark--color { display: none; }
+[data-theme="dark"] .footer__mark--white { display: block; }
+
+.footer__brand h3 {
+  font: 500 22px/1 var(--font-display);
+  letter-spacing: -0.02em;
+  margin-bottom: 16px;
+}
+.footer__brand p { color: var(--text-secondary); max-width: 28ch; }
+.footer__brand .lines {
+  margin-top: 32px;
+  display: grid;
+  gap: 4px;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+.footer__brand .lines a { color: var(--text-primary); }
+.footer__brand .lines a:hover { color: var(--brand); }
+
+.footer__col h4 {
+  font: 500 12px/1 var(--font-mono);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+.footer__col ul { list-style: none; display: grid; gap: 12px; }
+.footer__col a {
+  font: 500 14px/1.4 var(--font-display);
+  letter-spacing: -0.005em;
+  transition: color var(--duration-small) var(--ease-default);
+  display: inline-block;
+  position: relative;
+}
+.footer__col a:hover { color: var(--brand); }
+
+.footer__bar {
+  padding-block: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--text-muted);
+}
+
+/* ─────────────────────────────────────────────────────────────
+   UTILITIES
+   ───────────────────────────────────────────────────────────── */
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ═════════════════════════════════════════════════════════════
+   FOUNDATION PACK PAGE
+   ═════════════════════════════════════════════════════════════ */
+
+/* ─── FP Hero · full-bleed photo-studio image with brand wash (hero device, used once) ─── */
+.fp-hero {
+  position: relative;
+  isolation: isolate;
+  padding-block: 128px 96px;
+  overflow: hidden;
+  min-height: 88vh;
+  display: grid;
+  align-items: end;
+}
+@media (min-width: 768px)  { .fp-hero { padding-block: 160px 96px; min-height: 90vh; } }
+@media (min-width: 1024px) { .fp-hero { padding-block: 200px 120px; min-height: 94vh; } }
+
+.fp-hero__bg {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  overflow: hidden;
+}
+.fp-hero__bg-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.08);
+  filter: saturate(0.92) contrast(1.05);
+}
+@keyframes fp-hero-pan {
+  0%, 100% { transform: scale(1.08) translate(-1.5%, -1%); }
+  50%      { transform: scale(1.08) translate(1.5%, 1%); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .fp-hero__bg-img { animation: fp-hero-pan 32s ease-in-out infinite; }
+}
+.fp-hero__bg-tint {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg,
+      rgba(20, 8, 50, 0.55) 0%,
+      rgba(20, 8, 50, 0.62) 45%,
+      rgba(20, 8, 50, 0.86) 100%),
+    linear-gradient(135deg,
+      rgba(61, 30, 110, 0.55) 0%,
+      rgba(20, 8, 50, 0.35) 60%,
+      rgba(20, 8, 50, 0.20) 100%);
+}
+.fp-hero__grain {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image: radial-gradient(circle at 1px 1px, rgba(255,255,255,0.05) 1px, transparent 1.2px);
+  background-size: 3px 3px;
+  mix-blend-mode: overlay;
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+.fp-hero__inner { color: var(--color-paper-50); }
+.fp-hero__eyebrow {
+  font: 500 12px/1 var(--font-mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(250,250,250,0.85);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 32px;
+}
+.fp-hero__eyebrow::before {
+  content: "";
+  width: 24px; height: 1px;
+  background: rgba(250,250,250,0.6);
+}
+.fp-hero__headline {
+  font: 500 clamp(48px, 8vw, 120px) / 0.96 var(--font-display);
+  letter-spacing: -0.04em;
+  color: var(--color-paper-50);
+  max-width: 16ch;
+}
+.fp-hero__price-anchor {
+  margin-top: 32px;
+  font: 400 14px/1.55 var(--font-mono);
+  letter-spacing: 0.02em;
+  color: rgba(250,250,250,0.78);
+  padding-top: 20px;
+  border-top: 1px solid rgba(250,250,250,0.20);
+  max-width: 48ch;
+}
+.fp-hero__price-anchor .num {
+  color: var(--color-paper-50);
+  font-weight: 500;
+}
+@media (min-width: 1024px) { .fp-hero__price-anchor { margin-top: 48px; } }
+
+.fp-hero__ctas {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  margin-top: 32px;
+}
+@media (min-width: 768px) { .fp-hero__ctas { flex-direction: row; align-items: center; gap: 24px; margin-top: 48px; } }
+.fp-hero__ctas .btn--ghost { color: var(--color-paper-50); }
+.fp-hero__ctas .btn--ghost::after { background: var(--color-paper-50); }
+
+/* ─── Sticky page-nav · right rail desktop / top-pill mobile ─── */
+.pagenav {
+  position: fixed;
+  z-index: 70;
+  font: 500 12px/1.2 var(--font-mono);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  opacity: 0;
+  transform: translateY(10px);
+  pointer-events: none;
+  transition: opacity var(--duration-medium) var(--ease-default),
+              transform var(--duration-medium) var(--ease-default);
+  /* Mobile/tablet: bottom pill */
+  bottom: 16px;
+  left: 16px; right: 16px;
+  background: var(--canvas-elev);
+  border: 1px solid var(--border-subtle);
+  padding: 10px 12px;
+  overflow-x: auto;
+  white-space: nowrap;
+  -webkit-overflow-scrolling: touch;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.10);
+}
+.pagenav.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+.pagenav__list {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+.pagenav__list a {
+  color: var(--text-muted);
+  padding: 6px 0;
+  position: relative;
+  white-space: nowrap;
+  transition: color var(--duration-small) var(--ease-default);
+}
+.pagenav__list a::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 100%;
+  bottom: -2px;
+  height: 1px;
+  background: var(--brand);
+  transition: right var(--duration-medium) var(--ease-default);
+}
+.pagenav__list a:hover { color: var(--text-primary); }
+.pagenav__list a:hover::after,
+.pagenav__list a.is-active::after { right: 0; }
+.pagenav__list a.is-active { color: var(--brand); }
+.pagenav__title { display: none; }
+
+@media (min-width: 1024px) {
+  .pagenav {
+    top: 50%;
+    transform: translate(20px, -50%);
+    right: 32px;
+    bottom: auto;
+    left: auto;
+    background: transparent;
+    border: 0;
+    padding: 0;
+    overflow: visible;
+    box-shadow: none;
+  }
+  .pagenav.is-visible { transform: translate(0, -50%); }
+  .pagenav__title {
+    display: block;
+    color: var(--text-muted);
+    font: 500 10px/1 var(--font-mono);
+    letter-spacing: 0.08em;
+    margin-bottom: 20px;
+    padding-left: 24px;
+    position: relative;
+  }
+  .pagenav__title::before {
+    content: "";
+    position: absolute;
+    left: 0; top: 50%;
+    width: 14px; height: 1px;
+    background: currentColor;
+  }
+  .pagenav__list {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+  .pagenav__list a {
+    padding: 4px 0 4px 24px;
+    display: inline-flex;
+    align-items: center;
+  }
+  .pagenav__list a::before {
+    content: "";
+    position: absolute;
+    left: 0; top: 50%;
+    transform: translateY(-50%);
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: var(--border-strong);
+    transition: background var(--duration-small) var(--ease-default),
+                width var(--duration-medium) var(--ease-default);
+  }
+  .pagenav__list a.is-active::before {
+    background: var(--brand);
+    width: 16px;
+    border-radius: 0;
+  }
+  .pagenav__list a::after { display: none; }
+
+  /* ── Sub-list under Timeline · expands when Timeline group is active ── */
+  .pagenav__sub {
+    list-style: none;
+    margin: 0;
+    padding: 0 0 0 24px;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition: max-height 360ms var(--ease-default),
+                opacity 240ms var(--ease-default),
+                margin-top 240ms var(--ease-default);
+    display: grid;
+    gap: 10px;
+    margin-top: 0;
+  }
+  .pagenav__group.is-active .pagenav__sub {
+    max-height: 220px;
+    opacity: 1;
+    margin-top: 12px;
+  }
+  .pagenav__sub a {
+    padding: 2px 0 2px 16px;
+    font: 500 10px/1.2 var(--font-mono);
+    letter-spacing: 0.06em;
+    color: var(--text-muted);
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+  }
+  .pagenav__sub a::before {
+    content: "";
+    position: absolute;
+    left: 0; top: 50%;
+    transform: translateY(-50%);
+    width: 4px; height: 4px;
+    background: var(--border-strong);
+    transition: background var(--duration-small) var(--ease-default),
+                width var(--duration-medium) var(--ease-default);
+  }
+  .pagenav__sub a.is-active {
+    color: var(--brand);
+  }
+  .pagenav__sub a.is-active::before {
+    background: var(--brand);
+    width: 10px;
+  }
+}
+
+/* On mobile/tablet horizontal pill, hide sub-list entirely (keep it tight) */
+@media (max-width: 1023px) {
+  .pagenav__sub { display: none; }
+}
+
+/* ─── FP standard section spacing ─── */
+.fp-section { padding-block: 80px; }
+@media (min-width: 768px)  { .fp-section { padding-block: 120px; } }
+@media (min-width: 1024px) { .fp-section { padding-block: 160px; } }
+
+.fp-section__head {
+  display: grid;
+  gap: 24px;
+  margin-bottom: 48px;
+}
+.fp-section__eyebrow {
+  font: 500 12px/1 var(--font-mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.fp-section__eyebrow::before {
+  content: "";
+  width: 24px; height: 1px;
+  background: var(--border-strong);
+}
+.fp-section__headline {
+  font: 500 clamp(36px, 5vw, 72px) / 1 var(--font-display);
+  letter-spacing: -0.03em;
+  max-width: 18ch;
+}
+
+/* ─── Fit · 3 bulleted signals with violet check ─── */
+.fp-fit__list {
+  list-style: none;
+  display: grid;
+  gap: 0;
+  border-top: 1px solid var(--border-subtle);
+}
+.fp-fit__list > li {
+  display: grid;
+  grid-template-columns: 32px 1fr;
+  gap: 24px;
+  align-items: start;
+  padding-block: 28px;
+  border-bottom: 1px solid var(--border-subtle);
+  font: 400 clamp(17px, 1.5vw, 20px)/1.5 var(--font-body);
+  color: var(--text-primary);
+}
+.fp-fit__check {
+  width: 24px; height: 24px;
+  margin-top: 4px;
+  color: var(--brand);
+  flex-shrink: 0;
+}
+
+/* ─── What's included · 7 cards · 4-3 stagger ─── */
+.fp-included__grid {
+  display: grid;
+  gap: 16px;
+}
+@media (min-width: 768px)  { .fp-included__grid { grid-template-columns: 1fr 1fr; gap: 20px; } }
+@media (min-width: 1024px) {
+  .fp-included__grid { grid-template-columns: repeat(12, 1fr); gap: 24px; }
+  .fp-included__card:nth-child(-n+4) { grid-column: span 3; }
+  .fp-included__card:nth-child(n+5) { grid-column: span 4; }
+}
+.fp-included__card {
+  padding: 32px 28px;
+  border: 1px solid var(--border-subtle);
+  background: var(--canvas-elev);
+  display: grid;
+  grid-template-rows: auto auto 1fr auto;
+  gap: 16px;
+  min-height: 240px;
+  transition: transform var(--duration-medium) var(--ease-default),
+              border-color var(--duration-small) var(--ease-default),
+              background var(--duration-small) var(--ease-default);
+}
+.fp-included__card:hover {
+  transform: translateY(-4px);
+  border-color: var(--brand);
+}
+.fp-included__num {
+  font: 500 10px/1 var(--font-mono);
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+}
+.fp-included__icon {
+  width: 40px; height: 40px;
+  color: var(--brand);
+  display: inline-flex;
+}
+.fp-included__icon svg { width: 100%; height: 100%; }
+.fp-included__title {
+  font: 500 clamp(18px, 1.6vw, 22px)/1.2 var(--font-display);
+  letter-spacing: -0.01em;
+  color: var(--text-primary);
+}
+.fp-included__desc {
+  font: 400 14px/1.55 var(--font-body);
+  color: var(--text-secondary);
+}
+
+/* ─── Timeline · sticky horizontal scroll ─── */
+.fp-timeline { background: var(--canvas-elev); border-block: 1px solid var(--border-subtle); }
+.fp-timeline__intro { padding-block: 80px 32px; }
+@media (min-width: 768px)  { .fp-timeline__intro { padding-block: 120px 48px; } }
+@media (min-width: 1024px) { .fp-timeline__intro { padding-block: 160px 80px; } }
+
+.fp-timeline__pin { display: none; }
+@media (min-width: 1024px) {
+  .fp-timeline__pin {
+    display: block;
+    position: relative;
+    height: 500vh; /* 5 phases */
+  }
+  .fp-timeline__sticky {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow: hidden;
+  }
+  .fp-timeline__track {
+    display: flex;
+    height: 100%;
+    width: 500vw; /* 5 phases */
+    will-change: transform;
+  }
+}
+.fp-timeline__stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-bottom: 64px;
+}
+@media (min-width: 1024px) { .fp-timeline__stack { display: none; } }
+
+.fp-phase {
+  flex: 0 0 100%;
+  height: 100vh;
+  min-height: 580px;
+  padding: 40px 20px;
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  align-items: end;
+  isolation: isolate;
+}
+@media (min-width: 768px) { .fp-phase { padding: 48px 32px; } }
+@media (min-width: 1024px) {
+  .fp-phase {
+    padding: 80px;
+    height: 100%;
+    min-height: 100vh;
+    flex: 0 0 100vw;
+    width: 100vw;
+    align-items: center;
+  }
+}
+
+/* Full-bleed image with subtle ken-burns pan */
+.fp-phase__bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+  transform: scale(1.06);
+  filter: saturate(0.95);
+}
+@keyframes fp-phase-pan {
+  0%, 100% { transform: scale(1.06) translate(-1.5%, -1%); }
+  50%      { transform: scale(1.06) translate(1.5%, 1%); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .fp-phase__bg { animation: fp-phase-pan 28s ease-in-out infinite; }
+}
+
+/* Brand-tinted wash on top of image. Per-phase background-image declared below. */
+.fp-phase__tint {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.fp-phase__head {
+  display: grid;
+  gap: 16px;
+  align-content: center;
+  max-width: 640px;
+  position: relative;
+  z-index: 1;
+}
+@media (min-width: 1024px) { .fp-phase__head { max-width: 580px; } }
+
+.fp-phase__week {
+  font: 500 11px/1 var(--font-mono);
+  letter-spacing: 0.10em;
+  text-transform: uppercase;
+}
+.fp-phase__title {
+  font: 500 clamp(40px, 7vw, 96px)/0.92 var(--font-display);
+  letter-spacing: -0.035em;
+  max-width: 14ch;
+}
+.fp-phase__copy {
+  font: 400 clamp(15px, 1.4vw, 18px)/1.6 var(--font-body);
+  max-width: 44ch;
+}
+.fp-phase__deliverables {
+  margin-top: 16px;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font: 500 12px/1 var(--font-mono);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.fp-phase__deliverables li {
+  padding: 6px 10px;
+  border: 1px solid currentColor;
+  display: inline-block;
+  opacity: 0.85;
+}
+
+/* ── Phase theming · light bg = dark text, dark bg = light text ── */
+.fp-phase[data-phase-theme="light"] { color: var(--color-midnight); }
+.fp-phase[data-phase-theme="light"] .fp-phase__week { color: var(--color-violet-core); }
+.fp-phase[data-phase-theme="light"] .fp-phase__copy { color: rgba(16, 12, 36, 0.78); }
+.fp-phase[data-phase-theme="light"] .fp-phase__deliverables { color: rgba(16, 12, 36, 0.6); }
+.fp-phase[data-phase-theme="light"] .fp-phase__deliverables li { border-color: rgba(16, 12, 36, 0.25); }
+
+.fp-phase[data-phase-theme="dark"] { color: var(--color-paper-50); }
+.fp-phase[data-phase-theme="dark"] .fp-phase__week { color: var(--color-violet-lifted); }
+.fp-phase[data-phase-theme="dark"] .fp-phase__copy { color: rgba(250, 250, 250, 0.82); }
+.fp-phase[data-phase-theme="dark"] .fp-phase__deliverables { color: rgba(250, 250, 250, 0.7); }
+.fp-phase[data-phase-theme="dark"] .fp-phase__deliverables li { border-color: rgba(250, 250, 250, 0.25); }
+
+/* Phase 1 · Strategy · light wash on warm whiteboard image */
+.fp-phase--strategy .fp-phase__tint {
+  background:
+    linear-gradient(95deg,
+      rgba(245, 244, 250, 0.88) 0%,
+      rgba(245, 244, 250, 0.78) 45%,
+      rgba(245, 244, 250, 0.42) 100%),
+    linear-gradient(180deg, rgba(155, 111, 230, 0.18) 0%, transparent 40%);
+}
+
+/* Phase 2 · Identity · violet-core multiply on bright blue cubes image */
+.fp-phase--identity .fp-phase__tint {
+  background:
+    linear-gradient(95deg,
+      rgba(20, 8, 50, 0.88) 0%,
+      rgba(20, 8, 50, 0.72) 50%,
+      rgba(61, 30, 110, 0.55) 100%),
+    linear-gradient(180deg, rgba(61, 30, 110, 0.35) 0%, rgba(20, 8, 50, 0.0) 60%);
+}
+
+/* Phase 3 · Site & Deck · paper wash on Photoshop image */
+.fp-phase--site .fp-phase__tint {
+  background:
+    linear-gradient(95deg,
+      rgba(245, 244, 250, 0.90) 0%,
+      rgba(245, 244, 250, 0.76) 45%,
+      rgba(245, 244, 250, 0.42) 100%),
+    linear-gradient(180deg, transparent 60%, rgba(155, 111, 230, 0.15) 100%);
+}
+
+/* Phase 4 · Film · ink wash on dark Sony camera studio */
+.fp-phase--film .fp-phase__tint {
+  background:
+    linear-gradient(95deg,
+      rgba(8, 6, 20, 0.84) 0%,
+      rgba(8, 6, 20, 0.62) 55%,
+      rgba(8, 6, 20, 0.28) 100%),
+    linear-gradient(180deg, rgba(20, 8, 50, 0.30) 0%, transparent 50%);
+}
+.fp-phase--film .fp-phase__week { color: var(--accent); }
+
+/* Phase 5 · Launch · light wash on identity image (re-used with different treatment) */
+.fp-phase--launch .fp-phase__bg { filter: saturate(0.6) brightness(1.05); }
+.fp-phase--launch .fp-phase__tint {
+  background:
+    linear-gradient(95deg,
+      rgba(245, 244, 250, 0.92) 0%,
+      rgba(245, 244, 250, 0.78) 45%,
+      rgba(245, 244, 250, 0.45) 100%),
+    linear-gradient(180deg, rgba(155, 111, 230, 0.10) 0%, transparent 50%);
+}
+
+/* ─── Pricing tiers ─── */
+.fp-pricing__grid {
+  display: grid;
+  gap: 24px;
+}
+@media (min-width: 1024px) {
+  .fp-pricing__grid {
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 24px;
+    align-items: stretch;
+  }
+}
+.fp-tier {
+  padding: 40px 32px;
+  border: 1px solid var(--border-subtle);
+  background: var(--canvas-elev);
+  display: grid;
+  grid-template-rows: auto auto auto 1fr auto auto;
+  gap: 16px;
+  position: relative;
+  transition: transform var(--duration-medium) var(--ease-default),
+              border-color var(--duration-small) var(--ease-default);
+}
+.fp-tier:hover { transform: translateY(-4px); }
+.fp-tier--recommended {
+  border: 1px solid var(--brand);
+  background: var(--canvas);
+}
+@media (min-width: 1024px) {
+  .fp-tier--recommended { transform: scale(1.025); z-index: 1; }
+  .fp-tier--recommended:hover { transform: scale(1.025) translateY(-4px); }
+}
+.fp-tier__badge {
+  position: absolute;
+  top: -1px; right: 32px;
+  background: var(--brand);
+  color: var(--color-paper-50);
+  font: 500 10px/1 var(--font-mono);
+  letter-spacing: 0.10em;
+  text-transform: uppercase;
+  padding: 8px 12px;
+}
+.fp-tier__name {
+  font: 500 11px/1 var(--font-mono);
+  letter-spacing: 0.10em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.fp-tier__for {
+  font: 500 18px/1.3 var(--font-display);
+  letter-spacing: -0.01em;
+  color: var(--text-primary);
+}
+.fp-tier__price {
+  padding-block: 20px;
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+  font: 500 clamp(36px, 5vw, 56px)/1 var(--font-display);
+  letter-spacing: -0.025em;
+}
+.fp-tier__price-sym {
+  font-size: 0.5em;
+  color: var(--text-muted);
+  margin-right: 2px;
+}
+.fp-tier__price-plus {
+  font-size: 0.45em;
+  color: var(--text-muted);
+  margin-left: 4px;
+}
+.fp-tier__includes-label {
+  font: 500 10px/1 var(--font-mono);
+  letter-spacing: 0.10em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-top: 8px;
+}
+.fp-tier__includes {
+  list-style: none;
+  display: grid;
+  gap: 12px;
+  font: 400 14px/1.5 var(--font-body);
+  color: var(--text-secondary);
+}
+.fp-tier__includes li {
+  padding-left: 22px;
+  position: relative;
+}
+.fp-tier__includes li::before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: var(--brand);
+}
+.fp-tier__cta { margin-top: 16px; }
+.fp-tier__cta .btn { width: 100%; justify-content: space-between; }
+.fp-tier--recommended .fp-tier__cta .btn--primary {
+  animation: fp-tier-pulse 2.6s ease-in-out infinite;
+}
+@keyframes fp-tier-pulse {
+  0%, 100% { transform: scale(1); }
+  50%      { transform: scale(1.015); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fp-tier--recommended .fp-tier__cta .btn--primary { animation: none; }
+}
+
+/* ─── What's NOT included ─── */
+.fp-scope__list {
+  list-style: none;
+  display: grid;
+  gap: 0;
+  border-top: 1px solid var(--border-subtle);
+}
+.fp-scope__list li {
+  display: grid;
+  grid-template-columns: 24px 1fr;
+  gap: 16px;
+  padding-block: 20px;
+  border-bottom: 1px solid var(--border-subtle);
+  font: 400 clamp(15px, 1.4vw, 17px)/1.5 var(--font-body);
+  color: var(--text-primary);
+}
+.fp-scope__list li::before {
+  content: "—";
+  color: var(--text-muted);
+}
+.fp-scope__cont {
+  margin-top: 32px;
+  color: var(--text-secondary);
+  font: 400 clamp(15px, 1.4vw, 18px)/1.55 var(--font-body);
+  max-width: 56ch;
+}
+
+/* ─── FAQ accordion ─── */
+.fp-faq__list { border-top: 1px solid var(--border-subtle); max-width: 880px; }
+.fp-faq__item { border-bottom: 1px solid var(--border-subtle); }
+.fp-faq__item summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 28px 0;
+  display: grid;
+  grid-template-columns: 1fr 32px;
+  gap: 24px;
+  align-items: center;
+  font: 500 clamp(18px, 1.7vw, 22px)/1.3 var(--font-display);
+  letter-spacing: -0.01em;
+  color: var(--text-primary);
+  transition: color var(--duration-small) var(--ease-default);
+}
+.fp-faq__item summary::-webkit-details-marker { display: none; }
+.fp-faq__item summary::marker { display: none; }
+.fp-faq__item:hover summary { color: var(--brand); }
+.fp-faq__chevron {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--border-subtle);
+  transition: transform var(--duration-medium) var(--ease-default),
+              border-color var(--duration-small) var(--ease-default),
+              background var(--duration-small) var(--ease-default);
+}
+.fp-faq__chevron svg { width: 12px; height: 12px; transition: transform var(--duration-medium) var(--ease-default); }
+.fp-faq__item[open] .fp-faq__chevron {
+  border-color: var(--brand);
+  background: var(--brand);
+  color: var(--color-paper-50);
+}
+.fp-faq__item[open] .fp-faq__chevron svg { transform: rotate(180deg); }
+.fp-faq__answer {
+  padding: 0 64px 32px 0;
+  font: 400 clamp(15px, 1.3vw, 17px)/1.65 var(--font-body);
+  color: var(--text-secondary);
+  max-width: 64ch;
+  animation: fp-faq-fade 320ms var(--ease-default);
+}
+@keyframes fp-faq-fade {
+  from { opacity: 0; transform: translateY(-4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fp-faq__answer { animation: none; }
+}
+
+/* ─── Closing CTA · primary button inverts on the violet surface (dark-bg rule) ─── */
+.closing .btn--primary {
+  background: var(--color-paper-50);
+  color: var(--color-violet-core);
+}
+.closing .btn--primary:hover {
+  background: rgba(250, 250, 250, 0.92);
+}
+.closing .btn--primary .btn__arrow,
+.closing .btn--primary .btn__label { color: var(--color-violet-core); }
+
+/* ─── Nav theme override · when body has .is-nav-dark, every nav surface flips to paper-50 ─── */
+body.is-nav-dark .nav { background: transparent; backdrop-filter: blur(8px); }
+body.is-nav-dark .brand__text { color: var(--color-paper-50); }
+body.is-nav-dark .brand__text em { color: rgba(250, 250, 250, 0.55); }
+body.is-nav-dark .brand__mark--color { display: none; }
+body.is-nav-dark .brand__mark--white  { display: inline-block; }
+body.is-nav-dark .nav__links a { color: var(--color-paper-50); }
+body.is-nav-dark .nav__links a::after { background: var(--color-paper-50); }
+body.is-nav-dark .nav__links a[aria-current="page"] { color: var(--color-paper-50); }
+body.is-nav-dark .nav__links a[data-soon] { color: rgba(250, 250, 250, 0.50); }
+body.is-nav-dark .nav__links a[data-soon]::before {
+  color: rgba(250, 250, 250, 0.55);
+  border-color: rgba(250, 250, 250, 0.55);
+}
+body.is-nav-dark .nav__cta {
+  background: var(--color-paper-50);
+  color: var(--color-violet-core);
+}
+body.is-nav-dark .hamburger span { background: var(--color-paper-50); }
+body.is-nav-dark .theme-toggle { color: var(--color-paper-50); }
+body.is-nav-dark .theme-toggle svg { stroke: var(--color-paper-50); }
+/* Smooth transitions on every flipping element */
+.nav, .brand__text, .nav__links a, .nav__cta, .hamburger span, .theme-toggle {
+  transition: background var(--duration-medium) var(--ease-default),
+              color var(--duration-medium) var(--ease-default);
+}
+
+</style>
+</head>
+<body>
+
+<!-- ── INTRO LOADER · first session only ── -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__inner">
+    <div class="loader__wordmark">
+      <img class="loader__wordmark-mark" src="assets/logo/kree8-wave-white.svg" alt="" aria-hidden="true" />
+      <div class="loader__wordmark-text">Kree<span class="accent">8</span></div>
+    </div>
+    <div class="loader__counter" aria-live="polite">
+      <div class="loader__digits" id="loader-digits"></div>
+      <span>%</span>
+    </div>
+    <div class="loader__line"></div>
+  </div>
+  <div class="loader__curtain"></div>
+</div>
+
+<!-- ── NAVIGATION ── -->
+<header class="nav" id="nav">
+  <div class="nav__row">
+    <div class="nav__left">
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-controls="drawer" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <a href="index.html" class="brand" aria-label="Kree8studios — Home">
+        <img class="brand__mark brand__mark--color" src="assets/logo/kree8-wave-color.svg" alt="" aria-hidden="true" />
+        <img class="brand__mark brand__mark--white" src="assets/logo/kree8-wave-white.svg" alt="" aria-hidden="true" />
+        <span class="brand__text">Kree8<em>studios</em></span>
+      </a>
+    </div>
+    <nav aria-label="Primary" class="nav__center">
+      <ul class="nav__links" id="nav-links">
+        <li><a href="services.html">Services</a></li>
+        <li><a href="foundation-pack.html" aria-current="page">Foundation Pack</a></li>
+        <li><a href="work.html">Work</a></li>
+        <li><a href="studio.html">Studio</a></li>
+        <li><a href="work.html">Selected work</a></li>
+        <li><a href="journal.html">Journal</a></li>
+      </ul>
+    </nav>
+    <div class="nav__right">
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke-width="1.5" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke-width="1.5" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+        </svg>
+      </button>
+      <a href="start.html" class="nav__cta" data-magnetic data-cursor="action">Start a project</a>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile drawer -->
+<div class="drawer" id="drawer" aria-hidden="true">
+  <button class="drawer__close" id="drawer-close" aria-label="Close menu">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+      <path d="M18 6L6 18M6 6l12 12"/>
+    </svg>
+  </button>
+  <ul class="drawer__links">
+    <li><a href="services.html">Services</a></li>
+    <li><a href="foundation-pack.html" aria-current="page">Foundation Pack</a></li>
+    <li><a href="work.html">Work</a></li>
+    <li><a href="studio.html">Studio</a></li>
+    <li><a href="journal.html">Journal</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="drawer__meta">
+    <span class="caption">Lagos, NG</span>
+    <a href="mailto:hello@kree8studios.com" class="body-md">hello@kree8studios.com</a>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- ── STICKY IN-PAGE NAV ── -->
+  <aside class="pagenav" id="pagenav" aria-label="On this page">
+    <span class="pagenav__title">On this page</span>
+    <ul class="pagenav__list">
+      <li><a href="#fp-fit">Fit</a></li>
+      <li><a href="#fp-included">Included</a></li>
+      <li class="pagenav__group" id="pagenav-timeline-group">
+        <a href="#fp-timeline">Timeline</a>
+        <ul class="pagenav__sub" aria-label="Weeks">
+          <li><a href="#fp-timeline" data-week="0">01 · Strategy</a></li>
+          <li><a href="#fp-timeline" data-week="1">02 · Identity</a></li>
+          <li><a href="#fp-timeline" data-week="2">03 · Site &amp; deck</a></li>
+          <li><a href="#fp-timeline" data-week="3">04–06 · Film</a></li>
+          <li><a href="#fp-timeline" data-week="4">07–08 · Launch</a></li>
+        </ul>
+      </li>
+      <li><a href="#fp-pricing">Pricing</a></li>
+      <li><a href="#fp-scope">Scope</a></li>
+      <li><a href="#fp-faq">FAQ</a></li>
+    </ul>
+  </aside>
+
+  <!-- ── 1. HERO · full-bleed photo-studio image (hero device, used ONCE) ── -->
+  <section class="fp-hero" id="fp-hero" data-nav-theme="dark">
+    <div class="fp-hero__bg" aria-hidden="true">
+      <img class="fp-hero__bg-img" src="assets/images/fp-hero.jpg" alt="" />
+      <div class="fp-hero__bg-tint"></div>
+    </div>
+    <div class="fp-hero__grain" aria-hidden="true"></div>
+    <div class="container">
+      <div class="fp-hero__inner">
+        <div class="fp-hero__eyebrow">Foundation Pack · The flagship</div>
+        <h1 class="fp-hero__headline">
+          <span class="split" data-split>The complete</span><br/>
+          <span class="split" data-split>brand build.</span>
+        </h1>
+        <p class="fp-hero__price-anchor fade-up" style="--d: 600ms">
+          Launch pricing for the first 5 clients &nbsp;·&nbsp; ships in 6–8 weeks
+        </p>
+        <div class="fp-hero__ctas fade-up" style="--d: 800ms">
+          <a href="start.html" class="btn btn--primary" data-magnetic data-cursor="action">
+            <span class="btn__label">Start a project</span>
+            <span class="btn__arrow" aria-hidden="true">→</span>
+          </a>
+          <a href="#fp-timeline" class="btn btn--ghost" data-cursor="view">
+            <span class="btn__label">See the timeline</span>
+            <span class="btn__arrow" aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 2. WHO THIS IS FOR ── -->
+  <section class="fp-section" id="fp-fit">
+    <div class="container">
+      <div class="fp-section__head">
+        <span class="fp-section__eyebrow">This is for you if…</span>
+        <h2 class="fp-section__headline display-md">
+          <span class="split" data-split>You've built something real.</span><br/>
+          <span class="split" data-split>Your brand should match it.</span>
+        </h2>
+      </div>
+      <ul class="fp-fit__list">
+        <li>
+          <span class="fp-fit__check" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square">
+              <path d="M4 12l5 5L20 6"/>
+            </svg>
+          </span>
+          You've got a product people pay for, but the pitch deck is four Google Slides templates stitched together.
+        </li>
+        <li>
+          <span class="fp-fit__check" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square">
+              <path d="M4 12l5 5L20 6"/>
+            </svg>
+          </span>
+          You're about to raise, hire, or launch — and the brand is still the thing you've been meaning to fix.
+        </li>
+        <li>
+          <span class="fp-fit__check" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square">
+              <path d="M4 12l5 5L20 6"/>
+            </svg>
+          </span>
+          You don't want to run three agencies in parallel. You want one team, one brief, and a brand you can stop worrying about.
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ── 3. WHAT'S INCLUDED · 7 deliverables in 4-3 stagger ── -->
+  <section class="fp-section" id="fp-included" style="background: var(--canvas-elev); border-block: 1px solid var(--border-subtle);">
+    <div class="container">
+      <div class="fp-section__head">
+        <span class="fp-section__eyebrow">What's included</span>
+        <h2 class="fp-section__headline display-md">
+          <span class="split" data-split>Seven deliverables.</span><br/>
+          <span class="split" data-split>One invoice.</span>
+        </h2>
+        <p class="body-lg fade-up" style="max-width: 56ch; color: var(--text-secondary);">
+          Brand strategy document. Logo system. Full identity. Website. 90-second brand film. Social media kit. Pitch deck redesign. Everything in one place.
+        </p>
+      </div>
+      <div class="fp-included__grid">
+        <article class="fp-included__card">
+          <span class="fp-included__num">01</span>
+          <span class="fp-included__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="3" width="16" height="18"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
+          </span>
+          <h3 class="fp-included__title">Brand strategy</h3>
+          <p class="fp-included__desc">Positioning, audience, narrative, and the voice the rest of the brand speaks in.</p>
+        </article>
+        <article class="fp-included__card">
+          <span class="fp-included__num">02</span>
+          <span class="fp-included__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg>
+          </span>
+          <h3 class="fp-included__title">Logo system</h3>
+          <p class="fp-included__desc">Primary, secondary, monogram. Variations for every surface, with usage rules.</p>
+        </article>
+        <article class="fp-included__card">
+          <span class="fp-included__num">03</span>
+          <span class="fp-included__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="8" height="8"/><rect x="13" y="3" width="8" height="8"/><rect x="3" y="13" width="8" height="8"/><rect x="13" y="13" width="8" height="8"/></svg>
+          </span>
+          <h3 class="fp-included__title">Full identity</h3>
+          <p class="fp-included__desc">Type, colour, motion, illustration, photography direction — the whole system documented.</p>
+        </article>
+        <article class="fp-included__card">
+          <span class="fp-included__num">04</span>
+          <span class="fp-included__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="14"/><path d="M3 9h18M7 14h4"/></svg>
+          </span>
+          <h3 class="fp-included__title">Website</h3>
+          <p class="fp-included__desc">Marketing site built on a modern stack — Next.js, headless CMS, ready to ship.</p>
+        </article>
+        <article class="fp-included__card">
+          <span class="fp-included__num">05</span>
+          <span class="fp-included__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="6" width="18" height="12"/><path d="M10 9l5 3-5 3z" fill="currentColor"/></svg>
+          </span>
+          <h3 class="fp-included__title">90-second brand film</h3>
+          <p class="fp-included__desc">A film that explains the company in ninety seconds. Cuts for social included.</p>
+        </article>
+        <article class="fp-included__card">
+          <span class="fp-included__num">06</span>
+          <span class="fp-included__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="4" width="6" height="6"/><rect x="14" y="4" width="6" height="6"/><rect x="4" y="14" width="6" height="6"/><rect x="14" y="14" width="6" height="6"/></svg>
+          </span>
+          <h3 class="fp-included__title">Social media kit</h3>
+          <p class="fp-included__desc">Templates and motion presets for Instagram, LinkedIn, X — what your team posts next month.</p>
+        </article>
+        <article class="fp-included__card">
+          <span class="fp-included__num">07</span>
+          <span class="fp-included__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="14"/><path d="M3 8h18M8 21h8M12 17v4"/></svg>
+          </span>
+          <h3 class="fp-included__title">Pitch deck</h3>
+          <p class="fp-included__desc">Investor-ready deck. Same brand. Numbers, story, and ask in the right places.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 4. TIMELINE · sticky horizontal scroll ── -->
+  <section class="fp-timeline" id="fp-timeline">
+    <div class="container fp-timeline__intro">
+      <div class="fp-section__head">
+        <span class="fp-section__eyebrow">Timeline</span>
+        <h2 class="fp-section__headline display-md">
+          <span class="split" data-split>Six weeks.</span><br/>
+          <span class="split" data-split>Maybe eight.</span>
+        </h2>
+        <p class="body-lg fade-up" style="max-width: 56ch; color: var(--text-secondary);">
+          Week one: strategy. Week two: identity. Week three: site and deck. Weeks four to six: brand film. Weeks seven and eight: launch and handover. You're done before next quarter starts.
+        </p>
+      </div>
+    </div>
+
+    <!-- Desktop pinned horizontal scroll · 5 phases -->
+    <div class="fp-timeline__pin" id="fp-timeline-pin">
+      <div class="fp-timeline__sticky">
+        <div class="fp-timeline__track" id="fp-timeline-track">
+          <article class="fp-phase fp-phase--strategy" data-phase-theme="light">
+            <img class="fp-phase__bg" src="assets/images/fp-phase-strategy.jpg" alt="" aria-hidden="true" />
+            <div class="fp-phase__tint" aria-hidden="true"></div>
+            <div class="fp-phase__head">
+              <span class="fp-phase__week">Week 01</span>
+              <h3 class="fp-phase__title">Strategy.</h3>
+              <p class="fp-phase__copy">Who you are, who you're for, and what makes you the answer. We document the positioning, the audience, and the voice — before any pixel gets made.</p>
+              <ul class="fp-phase__deliverables">
+                <li>Positioning doc</li>
+                <li>Audience map</li>
+                <li>Brand voice</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="fp-phase fp-phase--identity" data-phase-theme="dark">
+            <img class="fp-phase__bg" src="assets/images/fp-phase-identity.jpg" alt="" aria-hidden="true" />
+            <div class="fp-phase__tint" aria-hidden="true"></div>
+            <div class="fp-phase__head">
+              <span class="fp-phase__week">Week 02</span>
+              <h3 class="fp-phase__title">Identity.</h3>
+              <p class="fp-phase__copy">Logo, type, colour, motion. The full visual system that'll appear on every surface a customer ever touches. Two rounds of revisions — most clients don't use the second.</p>
+              <ul class="fp-phase__deliverables">
+                <li>Logo system</li>
+                <li>Type + colour</li>
+                <li>Guidelines</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="fp-phase fp-phase--site" data-phase-theme="light">
+            <img class="fp-phase__bg" src="assets/images/fp-phase-site.jpg" alt="" aria-hidden="true" />
+            <div class="fp-phase__tint" aria-hidden="true"></div>
+            <div class="fp-phase__head">
+              <span class="fp-phase__week">Week 03</span>
+              <h3 class="fp-phase__title">Site &amp; deck.</h3>
+              <p class="fp-phase__copy">Marketing website plus investor deck, both speaking the same brand. Built on Next.js with a CMS your team can actually edit. Decks delivered in Figma + Keynote.</p>
+              <ul class="fp-phase__deliverables">
+                <li>Website</li>
+                <li>Pitch deck</li>
+                <li>Social kit</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="fp-phase fp-phase--film" data-phase-theme="dark">
+            <img class="fp-phase__bg" src="assets/images/fp-phase-film.jpg" alt="" aria-hidden="true" />
+            <div class="fp-phase__tint" aria-hidden="true"></div>
+            <div class="fp-phase__head">
+              <span class="fp-phase__week">Weeks 04–06</span>
+              <h3 class="fp-phase__title">Film.</h3>
+              <p class="fp-phase__copy">90 seconds that explain the company in a way an investor will actually finish. Original score from Kree8 Sound. Cuts for vertical, square, and the website hero.</p>
+              <ul class="fp-phase__deliverables">
+                <li>90s film</li>
+                <li>Social cuts</li>
+                <li>Score</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="fp-phase fp-phase--launch" data-phase-theme="light">
+            <img class="fp-phase__bg" src="assets/images/fp-phase-identity.jpg" alt="" aria-hidden="true" />
+            <div class="fp-phase__tint" aria-hidden="true"></div>
+            <div class="fp-phase__head">
+              <span class="fp-phase__week">Weeks 07–08</span>
+              <h3 class="fp-phase__title">Launch.</h3>
+              <p class="fp-phase__copy">Final polish, QA, and a clean handover. Source files, brand guidelines, access keys — yours. We stay on standby through launch week. Soft launch first, then the wide rollout.</p>
+              <ul class="fp-phase__deliverables">
+                <li>Final files</li>
+                <li>QA + polish</li>
+                <li>Launch support</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile/tablet vertical stack · 5 phases -->
+    <div class="container fp-timeline__stack">
+      <article class="fp-phase fp-phase--strategy" data-phase-theme="light">
+        <img class="fp-phase__bg" src="assets/images/fp-phase-strategy.jpg" alt="" aria-hidden="true" />
+        <div class="fp-phase__tint" aria-hidden="true"></div>
+        <div class="fp-phase__head">
+          <span class="fp-phase__week">Week 01</span>
+          <h3 class="fp-phase__title">Strategy.</h3>
+          <p class="fp-phase__copy">Who you are, who you're for, and what makes you the answer. We document positioning, audience, and voice — before any pixel gets made.</p>
+        </div>
+      </article>
+      <article class="fp-phase fp-phase--identity" data-phase-theme="dark">
+        <img class="fp-phase__bg" src="assets/images/fp-phase-identity.jpg" alt="" aria-hidden="true" />
+        <div class="fp-phase__tint" aria-hidden="true"></div>
+        <div class="fp-phase__head">
+          <span class="fp-phase__week">Week 02</span>
+          <h3 class="fp-phase__title">Identity.</h3>
+          <p class="fp-phase__copy">Logo, type, colour, motion. The full visual system that'll appear on every surface a customer ever touches.</p>
+        </div>
+      </article>
+      <article class="fp-phase fp-phase--site" data-phase-theme="light">
+        <img class="fp-phase__bg" src="assets/images/fp-phase-site.jpg" alt="" aria-hidden="true" />
+        <div class="fp-phase__tint" aria-hidden="true"></div>
+        <div class="fp-phase__head">
+          <span class="fp-phase__week">Week 03</span>
+          <h3 class="fp-phase__title">Site &amp; deck.</h3>
+          <p class="fp-phase__copy">Marketing website plus investor deck, both speaking the same brand. Built to ship.</p>
+        </div>
+      </article>
+      <article class="fp-phase fp-phase--film" data-phase-theme="dark">
+        <img class="fp-phase__bg" src="assets/images/fp-phase-film.jpg" alt="" aria-hidden="true" />
+        <div class="fp-phase__tint" aria-hidden="true"></div>
+        <div class="fp-phase__head">
+          <span class="fp-phase__week">Weeks 04–06</span>
+          <h3 class="fp-phase__title">Film.</h3>
+          <p class="fp-phase__copy">90 seconds that explain the company in a way an investor will actually finish. Original score, social cuts included.</p>
+        </div>
+      </article>
+      <article class="fp-phase fp-phase--launch" data-phase-theme="light">
+        <img class="fp-phase__bg" src="assets/images/fp-phase-identity.jpg" alt="" aria-hidden="true" />
+        <div class="fp-phase__tint" aria-hidden="true"></div>
+        <div class="fp-phase__head">
+          <span class="fp-phase__week">Weeks 07–08</span>
+          <h3 class="fp-phase__title">Launch.</h3>
+          <p class="fp-phase__copy">Final polish, QA, and a clean handover. We stay on standby through launch week. Soft launch first, then the wide rollout.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ── 5. MARQUEE · "SEVEN DELIVERABLES · ONE INVOICE · ONE TEAM" ── -->
+  <section class="marquee" aria-hidden="true" data-cursor="drag">
+    <div class="marquee__track">
+      <span class="marquee__item"><span class="idx">07</span>Seven deliverables</span>
+      <span class="marquee__glyph g-asterisk">✦</span>
+      <span class="marquee__item is-outline"><span class="idx">01</span>One invoice</span>
+      <span class="marquee__glyph g-diamond">◆</span>
+      <span class="marquee__item"><span class="idx">01</span>One team</span>
+      <span class="marquee__glyph g-dot">●</span>
+      <span class="marquee__item is-outline"><span class="idx">08wk</span>Six to eight weeks</span>
+      <span class="marquee__glyph g-arrow">→</span>
+
+      <span class="marquee__item"><span class="idx">07</span>Seven deliverables</span>
+      <span class="marquee__glyph g-asterisk">✦</span>
+      <span class="marquee__item is-outline"><span class="idx">01</span>One invoice</span>
+      <span class="marquee__glyph g-diamond">◆</span>
+      <span class="marquee__item"><span class="idx">01</span>One team</span>
+      <span class="marquee__glyph g-dot">●</span>
+      <span class="marquee__item is-outline"><span class="idx">08wk</span>Six to eight weeks</span>
+      <span class="marquee__glyph g-arrow">→</span>
+    </div>
+  </section>
+
+  <!-- ── 6. PRICING TIERS ── -->
+  <section class="fp-section" id="fp-pricing">
+    <div class="container">
+      <div class="fp-section__head">
+        <span class="fp-section__eyebrow">Pricing</span>
+        <h2 class="fp-section__headline display-md">
+          <span class="split" data-split>Three tiers.</span><br/>
+          <span class="split" data-split>One brand.</span>
+        </h2>
+        <p class="body-lg fade-up" style="max-width: 56ch; color: var(--text-secondary);">
+          Same seven deliverables across every tier. The difference is depth — film length, page count, system reach. Standard is what most pre-Series A teams take.
+        </p>
+      </div>
+      <div class="fp-pricing__grid">
+        <article class="fp-tier">
+          <span class="fp-tier__name">Launch</span>
+          <span class="fp-tier__for">For founders shipping their first product.</span>
+          <div class="fp-tier__price"><span class="fp-tier__price-sym">₦</span>850,000</div>
+          <span class="fp-tier__includes-label">What's in it</span>
+          <ul class="fp-tier__includes">
+            <li>Brand strategy + voice</li>
+            <li>Logo system + essential identity</li>
+            <li>5-page marketing website</li>
+            <li>Pitch deck redesign</li>
+            <li>60-second brand film, one cut</li>
+            <li>Social kit · 10 templates</li>
+          </ul>
+          <div class="fp-tier__cta">
+            <a href="#fp-closing" class="btn btn--ghost" data-cursor="action">
+              <span class="btn__label">Start with Launch</span>
+              <span class="btn__arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="fp-tier fp-tier--recommended">
+          <span class="fp-tier__badge">Recommended</span>
+          <span class="fp-tier__name">Standard</span>
+          <span class="fp-tier__for">For founders raising or scaling.</span>
+          <div class="fp-tier__price"><span class="fp-tier__price-sym">₦</span>1,200,000</div>
+          <span class="fp-tier__includes-label">Everything in Launch, plus</span>
+          <ul class="fp-tier__includes">
+            <li>Full identity system + guidelines</li>
+            <li>10-page editorial website</li>
+            <li>Investor pitch deck (full build)</li>
+            <li>90-second brand film + 2 social cuts</li>
+            <li>Social kit · 20 templates</li>
+            <li>Original score from Kree8 Sound</li>
+          </ul>
+          <div class="fp-tier__cta">
+            <a href="#fp-closing" class="btn btn--primary" data-magnetic data-cursor="action">
+              <span class="btn__label">Start with Standard</span>
+              <span class="btn__arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="fp-tier">
+          <span class="fp-tier__name">Extended</span>
+          <span class="fp-tier__for">For funded teams going wide.</span>
+          <div class="fp-tier__price"><span class="fp-tier__price-sym">₦</span>1,800,000<span class="fp-tier__price-plus">+</span></div>
+          <span class="fp-tier__includes-label">Everything in Standard, plus</span>
+          <ul class="fp-tier__includes">
+            <li>Multi-market brand guidelines</li>
+            <li>20-page site with custom modules</li>
+            <li>90s film + 3 platform-cut variations</li>
+            <li>Hiring kit + recruiter deck</li>
+            <li>Investor microsite</li>
+            <li>4 hours of creative consultation</li>
+          </ul>
+          <div class="fp-tier__cta">
+            <a href="#fp-closing" class="btn btn--ghost" data-cursor="action">
+              <span class="btn__label">Scope Extended</span>
+              <span class="btn__arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 7. WHAT'S NOT INCLUDED ── -->
+  <section class="fp-section" id="fp-scope" style="background: var(--canvas-elev); border-block: 1px solid var(--border-subtle);">
+    <div class="container">
+      <div class="fp-section__head">
+        <span class="fp-section__eyebrow">Honest scope</span>
+        <h2 class="fp-section__headline display-md">
+          <span class="split" data-split>What's not</span><br/>
+          <span class="split" data-split>in the pack.</span>
+        </h2>
+        <p class="body-lg fade-up" style="max-width: 56ch; color: var(--text-secondary);">
+          We're honest about scope. The Foundation Pack doesn't include:
+        </p>
+      </div>
+      <ul class="fp-scope__list">
+        <li>Ongoing monthly retainers — we'll quote these separately once your brand is live.</li>
+        <li>Paid media buying or ad campaign management.</li>
+        <li>Print production runs — we design the collateral; you choose the printer.</li>
+        <li>Custom software or app development beyond the marketing site.</li>
+      </ul>
+      <p class="fp-scope__cont fade-up">
+        If you need any of these, we can point you to people who do them well.
+      </p>
+    </div>
+  </section>
+
+  <!-- ── 8. FAQ ── -->
+  <section class="fp-section" id="fp-faq">
+    <div class="container">
+      <div class="fp-section__head">
+        <span class="fp-section__eyebrow">FAQ</span>
+        <h2 class="fp-section__headline display-md">
+          <span class="split" data-split>Frequently</span><br/>
+          <span class="split" data-split>asked.</span>
+        </h2>
+      </div>
+      <div class="fp-faq__list">
+        <details class="fp-faq__item">
+          <summary>
+            How long does a project actually take?
+            <span class="fp-faq__chevron" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </span>
+          </summary>
+          <p class="fp-faq__answer">
+            The Foundation Pack ships in six to eight weeks, depending on how complex the brand film is. Standalone projects move faster. We confirm dates in the proposal — and we build a two-day buffer into every deadline, because Lagos.
+          </p>
+        </details>
+
+        <details class="fp-faq__item">
+          <summary>
+            How does payment work?
+            <span class="fp-faq__chevron" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </span>
+          </summary>
+          <p class="fp-faq__answer">
+            We confirm the full scope and cost in a written proposal after our scoping call — we'd rather match the work to what you actually need than quote from a menu. Once scope is agreed: 50% to kick off, 50% when the final work is approved. Nothing hidden. We invoice in ₦, USD, or GBP depending on where you are.
+          </p>
+        </details>
+
+        <details class="fp-faq__item">
+          <summary>
+            What if we don't love the first round?
+            <span class="fp-faq__chevron" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </span>
+          </summary>
+          <p class="fp-faq__answer">
+            Every deliverable includes two rounds of revisions. Honestly, most clients don't use them — we sign off the brand strategy and creative direction before any design work starts, so by the time you see logos, the direction is already agreed. If something's still not right after two rounds, we stop and talk about why before anyone bills anything extra.
+          </p>
+        </details>
+
+        <details class="fp-faq__item">
+          <summary>
+            Who owns the work when it's done?
+            <span class="fp-faq__chevron" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </span>
+          </summary>
+          <p class="fp-faq__answer">
+            You do. Everything. Source files, logos, footage, music, website code. All transferred to you on final payment. We ask permission to show the work in our portfolio. That's it.
+          </p>
+        </details>
+
+        <details class="fp-faq__item">
+          <summary>
+            Is it really "one team" — or a bunch of freelancers in a Slack channel?
+            <span class="fp-faq__chevron" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </span>
+          </summary>
+          <p class="fp-faq__answer">
+            One team externally — one brief, one point of contact, one quality standard. Internally, we coordinate a vetted network of specialists across Sound, Frame, and Visual. That's the model that lets us deliver three disciplines without the overhead of three agencies. Every piece of work passes our internal review before you see anything.
+          </p>
+        </details>
+
+        <details class="fp-faq__item">
+          <summary>
+            Do you work with founders outside Nigeria?
+            <span class="fp-faq__chevron" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </span>
+          </summary>
+          <p class="fp-faq__answer">
+            Yes. Lagos is where we're based. The work ships anywhere. We've served founders raising in Lagos, pitching in the US, and hiring across the continent. Payment in ₦, USD, or GBP. Calls scheduled across time zones. The brand needs to travel with the company.
+          </p>
+        </details>
+
+        <details class="fp-faq__item">
+          <summary>
+            Can we do just one piece — say, only the website?
+            <span class="fp-faq__chevron" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </span>
+          </summary>
+          <p class="fp-faq__answer">
+            Yes. Every service is available on its own. We scope standalone work based on what you already have and what you need — tell us in the brief and we'll quote against that specific scope. Most founders pre-Series A take the Foundation Pack because it's more coherent as a whole than engaging three disciplines separately.
+          </p>
+        </details>
+
+        <details class="fp-faq__item">
+          <summary>
+            How do we actually start?
+            <span class="fp-faq__chevron" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </span>
+          </summary>
+          <p class="fp-faq__answer">
+            The form below. Two minutes, mostly checkboxes. We reply within four hours, Monday to Friday. If you'd rather message, we're on WhatsApp.
+          </p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 9. CLOSING CTA ── -->
+  <section class="closing" id="fp-closing" data-nav-theme="dark">
+    <div class="container section">
+      <div class="closing__inner">
+        <h2 class="display-lg">
+          <span class="split" data-split>Ready to look as serious</span><br/>
+          <span class="split" data-split>as your product?</span>
+        </h2>
+        <div>
+          <p class="closing__support body-lg fade-up">
+            Tell us about the brief. We'll reply by close of business — whichever side of the Atlantic that is.
+          </p>
+          <div style="margin-top: 32px;" class="fade-up" data-d="200">
+            <a href="start.html" class="btn btn--primary" data-magnetic data-cursor="action">
+              <span class="btn__label">Start a project</span>
+              <span class="btn__arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ── FOOTER ── -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <div class="footer__mark">
+          <img src="assets/logo/kree8-wave-color.svg" alt="" aria-hidden="true" class="footer__mark--color" />
+          <img src="assets/logo/kree8-wave-white.svg" alt="" aria-hidden="true" class="footer__mark--white" />
+        </div>
+        <h3>Kree8studios<span style="color: var(--brand);">.</span></h3>
+        <p>The brand studio for African founders building for the world.</p>
+        <div class="lines">
+          <span>Lagos, Nigeria</span>
+          <a href="mailto:hello@kree8studios.com">hello@kree8studios.com</a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>Studio</h4>
+        <ul>
+          <li><a href="studio.html">Studio</a></li>
+          <li><a href="work.html">Selected work</a></li>
+          <li><a href="journal.html">Journal</a></li>
+          <li><a href="providers.html">Join the network</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services-sound.html">Kree8 Sound</a></li>
+          <li><a href="services-frame.html">Kree8 Frame</a></li>
+          <li><a href="services-visual.html">Kree8 Visual</a></li>
+          <li><a href="foundation-pack.html" aria-current="page">The Foundation Pack</a></li>
+        <li><a href="start.html">Start a project</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="https://instagram.com/kree8studios_" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.linkedin.com/company/kree8studios1602" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://x.com/kree8studios_" rel="noopener">Twitter / X</a></li>
+          <li><a href="https://wa.me/2349060007022" rel="noopener">WhatsApp</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Service</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bar caption">
+      <span>© 2026 Kree8studios Ltd. · Lagos, Nigeria</span>
+      <span>CAC: RC-pending</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ── CUSTOM CURSOR (desktop ≥ 1024px, hover:hover) ── -->
+<div class="cursor" id="cursor" aria-hidden="true">
+  <span class="cursor__label" id="cursor-label"></span>
+</div>
+
+<!-- ── LIBS ── -->
+<script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js" defer></script>
+
+<script>
+/* ─────────────────────────────────────────────────────────────
+   THEME · system → user override, persisted
+   ───────────────────────────────────────────────────────────── */
+(function initTheme() {
+  const KEY = 'kree8.theme';
+  const root = document.documentElement;
+  const stored = localStorage.getItem(KEY);
+  const prefers = matchMedia('(prefers-color-scheme: dark)').matches;
+  const theme = stored || (prefers ? 'dark' : 'light');
+  root.setAttribute('data-theme', theme);
+
+  document.addEventListener('DOMContentLoaded', () => {
+    const btn = document.getElementById('theme-toggle');
+    if (!btn) return;
+    btn.addEventListener('click', () => {
+      const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      localStorage.setItem(KEY, next);
+    });
+  });
+})();
+
+/* ─────────────────────────────────────────────────────────────
+   INTRO LOADER · session-gated
+   ───────────────────────────────────────────────────────────── */
+(function initLoader() {
+  const SESSION_KEY = 'kree8.loaderShown';
+  const loader = document.getElementById('loader');
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (sessionStorage.getItem(SESSION_KEY) || reducedMotion) {
+    loader.classList.add('is-gone');
+    document.body.classList.add('is-loaded');
+    return;
+  }
+  sessionStorage.setItem(SESSION_KEY, '1');
+
+  document.body.style.overflow = 'hidden';
+  loader.classList.add('is-active');
+
+  // Build 3 digit slots: hundreds, tens, ones
+  const wrap = document.getElementById('loader-digits');
+  const slots = [];
+  for (let i = 0; i < 3; i++) {
+    const slot = document.createElement('span');
+    slot.className = 'digit';
+    const strip = document.createElement('span');
+    strip.className = 'digit__strip';
+    for (let n = 0; n <= 9; n++) {
+      const s = document.createElement('span');
+      s.textContent = n;
+      strip.appendChild(s);
+    }
+    slot.appendChild(strip);
+    wrap.appendChild(slot);
+    slots.push(strip);
+  }
+
+  function setPercent(pct) {
+    const str = String(pct).padStart(3, '0');
+    slots.forEach((strip, i) => {
+      const d = parseInt(str[i], 10);
+      strip.style.transform = `translateY(-${d}em)`;
+    });
+  }
+
+  setPercent(0);
+  const START = performance.now();
+  const DURATION = 1800;
+  function tick(now) {
+    const t = Math.min(1, (now - START) / DURATION);
+    const ease = 1 - Math.pow(1 - t, 3);
+    setPercent(Math.round(ease * 100));
+    if (t < 1) requestAnimationFrame(tick);
+    else {
+      setTimeout(() => {
+        // Phase 1: violet curtain rises to cover the loader content
+        loader.classList.add('is-curtaining');
+        setTimeout(() => {
+          // Phase 2: the whole loader (now violet) slides up off the top, revealing the homepage
+          loader.classList.add('is-exit');
+          setTimeout(() => {
+            loader.classList.add('is-gone');
+            document.body.style.overflow = '';
+            document.body.classList.add('is-loaded');
+            window.dispatchEvent(new CustomEvent('kree8:loaded'));
+          }, 520);
+        }, 480);
+      }, 240);
+    }
+  }
+  requestAnimationFrame(tick);
+})();
+
+/* ─────────────────────────────────────────────────────────────
+   LENIS · smooth scroll
+   ───────────────────────────────────────────────────────────── */
+let lenis;
+window.addEventListener('load', () => {
+  if (!window.Lenis || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  lenis = new Lenis({
+    duration: 1.2,
+    easing: t => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+    smoothWheel: true,
+  });
+  function raf(time) { lenis.raf(time); requestAnimationFrame(raf); }
+  requestAnimationFrame(raf);
+});
+
+/* ─────────────────────────────────────────────────────────────
+   NAV · compress past 120px
+   ───────────────────────────────────────────────────────────── */
+(function initNavScroll() {
+  const nav = document.getElementById('nav');
+  function check() {
+    nav.classList.toggle('is-stuck', window.scrollY > 120);
+  }
+  check();
+  window.addEventListener('scroll', check, { passive: true });
+})();
+
+/* ─────────────────────────────────────────────────────────────
+   MOBILE DRAWER
+   ───────────────────────────────────────────────────────────── */
+(function initDrawer() {
+  const drawer = document.getElementById('drawer');
+  const open = document.getElementById('hamburger');
+  const close = document.getElementById('drawer-close');
+  open.addEventListener('click', () => {
+    drawer.classList.add('is-open');
+    drawer.setAttribute('aria-hidden', 'false');
+    open.setAttribute('aria-expanded', 'true');
+    document.body.style.overflow = 'hidden';
+  });
+  function shut() {
+    drawer.classList.remove('is-open');
+    drawer.setAttribute('aria-hidden', 'true');
+    open.setAttribute('aria-expanded', 'false');
+    document.body.style.overflow = '';
+  }
+  close.addEventListener('click', shut);
+  drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', shut));
+})();
+
+/* ─────────────────────────────────────────────────────────────
+   SPLIT-TEXT · wrap each word in mask + inner span
+   ───────────────────────────────────────────────────────────── */
+(function initSplitText() {
+  const nodes = document.querySelectorAll('[data-split]');
+  nodes.forEach(node => {
+    const text = node.textContent;
+    node.textContent = '';
+    const words = text.split(/(\s+)/);
+    words.forEach((w, i) => {
+      if (/^\s+$/.test(w)) {
+        node.appendChild(document.createTextNode(w));
+      } else {
+        const word = document.createElement('span');
+        word.className = 'word';
+        const inner = document.createElement('span');
+        inner.className = 'word-inner';
+        inner.style.setProperty('--d', `${i * 60}ms`);
+        inner.textContent = w;
+        word.appendChild(inner);
+        node.appendChild(word);
+      }
+    });
+  });
+})();
+
+/* ─────────────────────────────────────────────────────────────
+   REVEAL OBSERVER · split + fade-up + mask
+   ───────────────────────────────────────────────────────────── */
+(function initReveals() {
+  const targets = document.querySelectorAll('.split, .fade-up, .mask');
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('is-in');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.15, rootMargin: '0px 0px -10% 0px' });
+  targets.forEach(t => io.observe(t));
+})();
+
+/* ─────────────────────────────────────────────────────────────
+   CUSTOM CURSOR + MAGNETIC CTAs (desktop ≥ 1024px, fine pointer)
+   ───────────────────────────────────────────────────────────── */
+(function initCursor() {
+  const canHover = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  const isDesktop = matchMedia('(min-width: 1024px)').matches;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!canHover || !isDesktop || reduced) return;
+
+  const cursor = document.getElementById('cursor');
+  const label = document.getElementById('cursor-label');
+  let mx = window.innerWidth / 2, my = window.innerHeight / 2;
+  let cx = mx, cy = my;
+
+  function frame() {
+    cx += (mx - cx) * 0.55;
+    cy += (my - cy) * 0.55;
+    cursor.style.transform = `translate(${cx - 7}px, ${cy - 7}px)`;
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+
+  document.addEventListener('pointermove', e => {
+    mx = e.clientX; my = e.clientY;
+  }, { passive: true });
+
+  // Hover targets
+  const hoverable = 'a, button, [data-cursor], [data-magnetic]';
+  document.querySelectorAll(hoverable).forEach(el => {
+    el.addEventListener('pointerenter', () => {
+      cursor.classList.add('is-hovering');
+      const t = el.getAttribute('data-cursor');
+      if (t === 'view') label.textContent = 'View';
+      else if (t === 'drag') label.textContent = 'Drag';
+      else if (t === 'action') label.textContent = '+';
+      else label.textContent = '';
+    });
+    el.addEventListener('pointerleave', () => {
+      cursor.classList.remove('is-hovering');
+      label.textContent = '';
+    });
+  });
+
+  // Magnetic
+  document.querySelectorAll('[data-magnetic]').forEach(el => {
+    const radius = 80;
+    let raf;
+    function reset() {
+      el.style.transform = '';
+      const label = el.querySelector('.btn__label');
+      if (label) label.style.transform = '';
+    }
+    el.addEventListener('pointermove', e => {
+      const rect = el.getBoundingClientRect();
+      const cx = rect.left + rect.width / 2;
+      const cy = rect.top + rect.height / 2;
+      const dx = e.clientX - cx;
+      const dy = e.clientY - cy;
+      const dist = Math.hypot(dx, dy);
+      if (dist < radius * 1.5) {
+        if (raf) cancelAnimationFrame(raf);
+        raf = requestAnimationFrame(() => {
+          el.style.transform = `translate(${dx * 0.3}px, ${dy * 0.3}px)`;
+          const inner = el.querySelector('.btn__label');
+          if (inner) inner.style.transform = `translate(${dx * 0.15}px, ${dy * 0.15}px)`;
+        });
+      }
+    });
+    el.addEventListener('pointerleave', reset);
+  });
+
+  // Clip-path ink-spread on primary buttons
+  document.querySelectorAll('.btn--primary').forEach(btn => {
+    btn.addEventListener('pointerenter', e => {
+      const r = btn.getBoundingClientRect();
+      btn.style.setProperty('--mx', `${e.clientX - r.left}px`);
+      btn.style.setProperty('--my', `${e.clientY - r.top}px`);
+    });
+  });
+})();
+
+/* ─────────────────────────────────────────────────────────────
+   PROMISE · sticky horizontal scroll (desktop only)
+   ───────────────────────────────────────────────────────────── */
+(function initHorizontalPromise() {
+  const isDesktop = matchMedia('(min-width: 1024px)').matches;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!isDesktop || reduced) return;
+
+  const pin = document.getElementById('promise-pin');
+  const track = document.getElementById('promise-track');
+  if (!pin || !track) return;
+
+  function onScroll() {
+    const rect = pin.getBoundingClientRect();
+    const total = pin.offsetHeight - window.innerHeight;
+    const scrolled = Math.min(Math.max(-rect.top, 0), total);
+    const progress = scrolled / total;
+    const maxX = track.scrollWidth - window.innerWidth;
+    track.style.transform = `translate3d(${-progress * maxX}px, 0, 0)`;
+  }
+
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll, { passive: true });
+  onScroll();
+})();
+
+/* ─────────────────────────────────────────────────────────────
+   MOTIFS · build waveform bars + video-grid cells
+   ───────────────────────────────────────────────────────────── */
+(function initMotifs() {
+  document.querySelectorAll('.motif-waveform').forEach(wave => {
+    if (wave.children.length) return;
+    const count = 64;
+    for (let i = 0; i < count; i++) {
+      const bar = document.createElement('span');
+      bar.className = 'bar';
+      const h = 20 + Math.sin(i * 0.4) * 30 + Math.random() * 80;
+      bar.style.height = `${h}px`;
+      bar.style.animationDelay = `${(i * 30) % 1400}ms`;
+      wave.appendChild(bar);
+    }
+  });
+  document.querySelectorAll('.motif-grid').forEach(grid => {
+    if (grid.children.length) return;
+    const cells = 8 * 11;
+    for (let i = 0; i < cells; i++) {
+      const d = document.createElement('div');
+      grid.appendChild(d);
+    }
+  });
+})();
+
+/* ─────────────────────────────────────────────────────────────
+   STEP NUMBER ODOMETERS · roll on viewport entry
+   ───────────────────────────────────────────────────────────── */
+(function initStepOdometers() {
+  const steps = document.querySelectorAll('.step .digit');
+  if (!steps.length) return;
+
+  steps.forEach(slot => {
+    const target = parseInt(slot.getAttribute('data-target'), 10);
+    const strip = slot.querySelector('.digit__strip');
+    for (let n = 0; n <= 9; n++) {
+      const s = document.createElement('span');
+      s.textContent = n;
+      strip.appendChild(s);
+    }
+    strip.dataset.target = target;
+  });
+
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        const strip = e.target.querySelector('.digit__strip');
+        const target = parseInt(strip.dataset.target, 10);
+        strip.style.transform = `translateY(-${target}em)`;
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.5 });
+
+  steps.forEach(s => io.observe(s));
+})();
+
+/* ─────────────────────────────────────────────────────────────
+   FOUNDATION PACK · TIMELINE horizontal scroll (desktop only)
+   Mirrors the homepage Promise pin handler — independent IDs.
+   Also drives the pagenav week sub-list active state.
+   ───────────────────────────────────────────────────────────── */
+(function initHorizontalTimeline() {
+  const isDesktop = matchMedia('(min-width: 1024px)').matches;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!isDesktop || reduced) return;
+
+  const pin = document.getElementById('fp-timeline-pin');
+  const track = document.getElementById('fp-timeline-track');
+  if (!pin || !track) return;
+
+  const phaseCount = 5;
+  const weekLinks = Array.from(document.querySelectorAll('.pagenav__sub a[data-week]'));
+
+  function onScroll() {
+    const rect = pin.getBoundingClientRect();
+    const total = pin.offsetHeight - window.innerHeight;
+    const scrolled = Math.min(Math.max(-rect.top, 0), total);
+    const progress = total > 0 ? scrolled / total : 0;
+    const maxX = track.scrollWidth - window.innerWidth;
+    track.style.transform = `translate3d(${-progress * maxX}px, 0, 0)`;
+
+    // Drive the pagenav week sub-list
+    if (weekLinks.length) {
+      const idx = Math.min(Math.floor(progress * phaseCount), phaseCount - 1);
+      weekLinks.forEach((a, i) => a.classList.toggle('is-active', i === idx));
+    }
+  }
+
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll, { passive: true });
+  onScroll();
+})();
+
+/* ─────────────────────────────────────────────────────────────
+   FOUNDATION PACK · STICKY PAGE NAV (visible after hero, with scroll-spy)
+   · expands Timeline group with 5-week sub-list as user moves through the pin
+   · hides as soon as FAQ section enters the upper viewport
+   ───────────────────────────────────────────────────────────── */
+(function initPageNav() {
+  const pagenav = document.getElementById('pagenav');
+  if (!pagenav) return;
+
+  const links = Array.from(pagenav.querySelectorAll('a[href^="#"]'));
+  const mainLinks = Array.from(pagenav.querySelectorAll('.pagenav__list > li > a[href^="#"]'));
+  const sectionMap = new Map();
+  mainLinks.forEach(a => {
+    const id = a.getAttribute('href').slice(1);
+    const el = document.getElementById(id);
+    if (el) sectionMap.set(id, { link: a, el });
+  });
+
+  const hero = document.getElementById('fp-hero');
+  const faq  = document.getElementById('fp-faq');
+  const timelineGroup = document.getElementById('pagenav-timeline-group');
+  const timelineLink  = timelineGroup?.querySelector(':scope > a');
+
+  function onScroll() {
+    if (!hero) return;
+    const heroBottom = hero.getBoundingClientRect().bottom;
+    const NAV_BAND = 80;
+
+    // Show after hero is past, hide once FAQ has entered upper viewport
+    const heroPassed = heroBottom < NAV_BAND;
+    let faqEntered = false;
+    if (faq) {
+      const r = faq.getBoundingClientRect();
+      // FAQ "entered" once its top has crossed ~45% down from viewport top
+      faqEntered = r.top < window.innerHeight * 0.45;
+    }
+    pagenav.classList.toggle('is-visible', heroPassed && !faqEntered);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // Active main section · scroll-spy
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      const id = e.target.id;
+      const item = sectionMap.get(id);
+      if (!item) return;
+      if (e.isIntersecting) {
+        mainLinks.forEach(l => l.classList.remove('is-active'));
+        item.link.classList.add('is-active');
+        // Expand Timeline group sub-list only when Timeline is the active section
+        if (timelineGroup) {
+          timelineGroup.classList.toggle('is-active', id === 'fp-timeline');
+        }
+      }
+    });
+  }, { rootMargin: '-30% 0px -60% 0px', threshold: 0 });
+  sectionMap.forEach(({ el }) => io.observe(el));
+
+  // Smooth scroll on anchor click
+  links.forEach(a => {
+    a.addEventListener('click', e => {
+      const id = a.getAttribute('href').slice(1);
+      const t = document.getElementById(id);
+      if (!t) return;
+      e.preventDefault();
+      // For week sub-links · jump to a position inside the timeline pin matching that week
+      const weekIdx = parseInt(a.dataset.week, 10);
+      if (!isNaN(weekIdx)) {
+        const pin = document.getElementById('fp-timeline-pin');
+        const isDesktop = matchMedia('(min-width: 1024px)').matches;
+        if (pin && isDesktop) {
+          const total = pin.offsetHeight - window.innerHeight;
+          const phaseCount = 5;
+          // Land roughly at the middle of that week's slot in the pin
+          const target = (weekIdx + 0.5) / phaseCount;
+          const pinTop = pin.getBoundingClientRect().top + window.scrollY;
+          const top = pinTop + target * total;
+          window.scrollTo({ top, behavior: 'smooth' });
+          return;
+        }
+      }
+      const top = t.getBoundingClientRect().top + window.scrollY - 32;
+      window.scrollTo({ top, behavior: 'smooth' });
+    });
+  });
+})();
+
+/* ─────────────────────────────────────────────────────────────
+   SOON LINKS · stop navigation on pages not yet built
+   ───────────────────────────────────────────────────────────── */
+(function initSoonLinks() {
+  document.querySelectorAll('a[data-soon]').forEach(a => {
+    a.addEventListener('click', e => { e.preventDefault(); });
+  });
+})();
+
+/* ─────────────────────────────────────────────────────────────
+   FOUNDATION PACK · NAV THEME · auto-flip to paper-50 when over
+   dark surfaces (hero image, dark timeline phases, closing CTA)
+   ───────────────────────────────────────────────────────────── */
+(function initNavTheme() {
+  const NAV_BAND = 88; // approximate nav height threshold
+  const desktopMQ = matchMedia('(min-width: 1024px)');
+
+  // Static dark sections (mark with data-nav-theme="dark")
+  const staticDarkSections = Array.from(document.querySelectorAll('[data-nav-theme="dark"]'));
+
+  // Timeline phases for fine-grained detection
+  const pin       = document.getElementById('fp-timeline-pin');
+  const track     = document.getElementById('fp-timeline-track');
+  const stackEl   = document.querySelector('.fp-timeline__stack');
+  const phasesDesk  = track ? Array.from(track.querySelectorAll('.fp-phase')) : [];
+  const phasesStack = stackEl ? Array.from(stackEl.querySelectorAll('.fp-phase')) : [];
+
+  function staticIsCrossingNav(el) {
+    const r = el.getBoundingClientRect();
+    return r.top < NAV_BAND && r.bottom > NAV_BAND;
+  }
+
+  function activePhaseTheme() {
+    if (desktopMQ.matches) {
+      if (!pin || !phasesDesk.length) return null;
+      const r = pin.getBoundingClientRect();
+      // Pin is in its sticky window when top is at/above 0 and bottom still beyond viewport
+      if (r.top > 0 || r.bottom < window.innerHeight) return null;
+      const total = pin.offsetHeight - window.innerHeight;
+      const scrolled = Math.min(Math.max(-r.top, 0), total);
+      const progress = total > 0 ? scrolled / total : 0;
+      const idx = Math.min(Math.floor(progress * phasesDesk.length), phasesDesk.length - 1);
+      return phasesDesk[idx].dataset.phaseTheme || null;
+    } else {
+      // Mobile/tablet: which stacked phase is currently crossing the nav band
+      for (const p of phasesStack) {
+        if (staticIsCrossingNav(p)) return p.dataset.phaseTheme || null;
+      }
+      return null;
+    }
+  }
+
+  function check() {
+    let dark = false;
+    for (const s of staticDarkSections) {
+      if (staticIsCrossingNav(s)) { dark = true; break; }
+    }
+    if (!dark) {
+      const theme = activePhaseTheme();
+      if (theme === 'dark') dark = true;
+    }
+    document.body.classList.toggle('is-nav-dark', dark);
+  }
+
+  window.addEventListener('scroll', check, { passive: true });
+  window.addEventListener('resize', check, { passive: true });
+  desktopMQ.addEventListener?.('change', check);
+  check();
+})();
+
+</script>
+</body>
+</html>

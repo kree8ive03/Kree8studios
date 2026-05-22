@@ -1,0 +1,185 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "$description": "Kree8studios design system — single source of truth. Consumed by /tokens.css (emits CSS custom properties), tailwind.config.ts (for Tailwind v4 migration), and any downstream tooling.",
+  "$version": "2.1.0",
+
+  "color": {
+    "violet": {
+      "core":   { "$value": "#3D1E6E", "$type": "color", "$description": "Primary brand. Buttons, key surfaces, headlines under emphasis." },
+      "active": { "$value": "#9B6FE6", "$type": "color", "$description": "Mid-tone violet. Hover states, gradient midpoint." },
+      "tint":   { "$value": "#F4EEFB", "$type": "color", "$description": "Translucent violet on canvas. The note panel on Studio, accent fills." }
+    },
+    "electric-blue": {
+      "default": { "$value": "#0473C2", "$type": "color", "$description": "Accent. Focus rings, active-state highlights, underline draws." }
+    },
+    "cyan": {
+      "bright":  { "$value": "#06B6D4", "$type": "color", "$description": "Frame division skew accent. Active video highlights." }
+    },
+    "indigo": {
+      "deep":    { "$value": "#1E1B4B", "$type": "color", "$description": "Sound division skew accent. Deeper shadow." }
+    },
+    "paper": {
+      "50":      { "$value": "#FAFAFA", "$type": "color", "$description": "Light canvas. Body text on dark surfaces, primary type on light." }
+    },
+    "canvas": {
+      "default":  { "$value": "#F5F2EE", "$type": "color", "$description": "Warm canvas. Site default in light mode." },
+      "elev":     { "$value": "#EEEAE4", "$type": "color", "$description": "Elevated canvas. Cards, filled inputs." }
+    },
+    "ink": {
+      "1000":    { "$value": "#080614", "$type": "color", "$description": "Deepest dark. Confirmation overlays, film panel backdrops." },
+      "midnight": { "$value": "#100824", "$type": "color", "$description": "Deep violet-black. Dark surfaces." }
+    },
+    "text": {
+      "primary":   { "$value": "#1A1721", "$type": "color", "$description": "Headlines, body on canvas." },
+      "secondary": { "$value": "#4A4252", "$type": "color", "$description": "Body, descriptions." },
+      "muted":     { "$value": "#7A6B92", "$type": "color", "$description": "Captions, mono labels, meta." }
+    },
+    "border": {
+      "subtle": { "$value": "#E4DED5", "$type": "color", "$description": "1px dividers, card outlines on canvas." },
+      "strong": { "$value": "#C8BFB1", "$type": "color", "$description": "Hover states on subtle borders, accent dividers." }
+    },
+    "feedback": {
+      "success": { "$value": "#1E8E5C", "$type": "color", "$description": "Form success, confirmation. WCAG AA on paper-50." },
+      "error":   { "$value": "#C92638", "$type": "color", "$description": "Form errors. WCAG AA on paper-50." }
+    },
+    "signature-red": {
+      "default": { "$value": "#E74C5C", "$type": "color", "$description": "REC dot pulse on video frames, attention indicators." }
+    }
+  },
+
+  "gradient": {
+    "signature": {
+      "$value": "linear-gradient(90deg, #3D1E6E 0%, #9B6FE6 50%, #0473C2 100%)",
+      "$type": "gradient",
+      "$description": "Used ONCE per page. Hero accents, dividers, reading-progress bars."
+    }
+  },
+
+  "font-family": {
+    "display": { "$value": "Söhne, 'Inter Display', system-ui, -apple-system, sans-serif", "$type": "fontFamily" },
+    "body":    { "$value": "Söhne, Inter, system-ui, -apple-system, sans-serif", "$type": "fontFamily" },
+    "mono":    { "$value": "'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace", "$type": "fontFamily" }
+  },
+
+  "font-size": {
+    "display-xl":  { "$value": "clamp(48px, 8vw, 128px)",   "$type": "dimension" },
+    "display-lg":  { "$value": "clamp(40px, 6vw, 96px)",    "$type": "dimension" },
+    "display-md":  { "$value": "clamp(28px, 4vw, 56px)",    "$type": "dimension" },
+    "heading-1":   { "$value": "clamp(34px, 4.5vw, 64px)",  "$type": "dimension" },
+    "heading-2":   { "$value": "clamp(24px, 2.4vw, 32px)",  "$type": "dimension" },
+    "heading-3":   { "$value": "clamp(20px, 2vw, 26px)",    "$type": "dimension" },
+    "body-lg":     { "$value": "clamp(17px, 1.5vw, 21px)",  "$type": "dimension" },
+    "body-md":     { "$value": "15px",                       "$type": "dimension" },
+    "body-sm":     { "$value": "13px",                       "$type": "dimension" },
+    "caption":     { "$value": "12px",                       "$type": "dimension" },
+    "mono-sm":     { "$value": "11px",                       "$type": "dimension" },
+    "mono-xs":     { "$value": "10px",                       "$type": "dimension" }
+  },
+
+  "font-weight": {
+    "regular": { "$value": 400, "$type": "fontWeight" },
+    "medium":  { "$value": 500, "$type": "fontWeight" }
+  },
+
+  "line-height": {
+    "tight":    { "$value": 0.94, "$type": "number", "$description": "Display titles." },
+    "snug":     { "$value": 1.1,  "$type": "number", "$description": "Headlines." },
+    "normal":   { "$value": 1.4,  "$type": "number", "$description": "Body short." },
+    "relaxed":  { "$value": 1.55, "$type": "number", "$description": "Body lg." },
+    "loose":    { "$value": 1.65, "$type": "number", "$description": "Article reading body." }
+  },
+
+  "letter-spacing": {
+    "display":    { "$value": "-0.04em", "$type": "dimension" },
+    "headline":   { "$value": "-0.025em", "$type": "dimension" },
+    "body":       { "$value": "0",       "$type": "dimension" },
+    "mono-caption": { "$value": "0.10em", "$type": "dimension" },
+    "mono-label":   { "$value": "0.06em", "$type": "dimension" }
+  },
+
+  "spacing": {
+    "0":  { "$value": "0",     "$type": "dimension" },
+    "1":  { "$value": "4px",   "$type": "dimension" },
+    "2":  { "$value": "8px",   "$type": "dimension" },
+    "3":  { "$value": "12px",  "$type": "dimension" },
+    "4":  { "$value": "16px",  "$type": "dimension" },
+    "5":  { "$value": "20px",  "$type": "dimension" },
+    "6":  { "$value": "24px",  "$type": "dimension" },
+    "8":  { "$value": "32px",  "$type": "dimension" },
+    "10": { "$value": "40px",  "$type": "dimension" },
+    "12": { "$value": "48px",  "$type": "dimension" },
+    "16": { "$value": "64px",  "$type": "dimension" },
+    "20": { "$value": "80px",  "$type": "dimension" },
+    "24": { "$value": "96px",  "$type": "dimension" },
+    "32": { "$value": "128px", "$type": "dimension" },
+    "40": { "$value": "160px", "$type": "dimension" },
+    "50": { "$value": "200px", "$type": "dimension" }
+  },
+
+  "radius": {
+    "none": { "$value": "0",    "$type": "dimension", "$description": "Default. No rounded corners — brand constraint." },
+    "sm":   { "$value": "4px",  "$type": "dimension" },
+    "md":   { "$value": "12px", "$type": "dimension", "$description": "Hero media frames, case study tiles." },
+    "lg":   { "$value": "18px", "$type": "dimension", "$description": "Major hero frames." },
+    "full": { "$value": "9999px", "$type": "dimension", "$description": "Pills, social tags." }
+  },
+
+  "duration": {
+    "instant":   { "$value": "120ms", "$type": "duration" },
+    "small":     { "$value": "180ms", "$type": "duration" },
+    "medium":    { "$value": "240ms", "$type": "duration" },
+    "step":      { "$value": "320ms", "$type": "duration", "$description": "Step transitions, progress fills." },
+    "large":     { "$value": "480ms", "$type": "duration" },
+    "ambient":   { "$value": "800ms", "$type": "duration", "$description": "Image Ken-Burns, parallax recoveries." },
+    "loop":      { "$value": "40s",   "$type": "duration", "$description": "Marquee loops." }
+  },
+
+  "easing": {
+    "default": { "$value": "cubic-bezier(0.65, 0, 0.35, 1)", "$type": "cubicBezier" },
+    "ease-out": { "$value": "cubic-bezier(0.16, 1, 0.3, 1)", "$type": "cubicBezier" },
+    "expressive": { "$value": "cubic-bezier(0.34, 1.56, 0.64, 1)", "$type": "cubicBezier", "$description": "Spring snap-back, with overshoot." }
+  },
+
+  "breakpoint": {
+    "sm":  { "$value": "640px",  "$type": "dimension" },
+    "md":  { "$value": "768px",  "$type": "dimension" },
+    "lg":  { "$value": "1024px", "$type": "dimension" },
+    "xl":  { "$value": "1280px", "$type": "dimension" },
+    "2xl": { "$value": "1440px", "$type": "dimension" }
+  },
+
+  "z-index": {
+    "behind": { "$value": -1, "$type": "number" },
+    "base":   { "$value": 0,  "$type": "number" },
+    "raised": { "$value": 1,  "$type": "number" },
+    "sticky": { "$value": 20, "$type": "number" },
+    "nav":    { "$value": 50, "$type": "number" },
+    "drawer": { "$value": 60, "$type": "number" },
+    "modal":  { "$value": 80, "$type": "number" },
+    "overlay": { "$value": 100, "$type": "number" }
+  },
+
+  "shadow": {
+    "card-soft":  { "$value": "0 4px 24px rgba(8, 6, 20, 0.08)",  "$type": "shadow" },
+    "card-lift":  { "$value": "0 32px 80px rgba(0, 0, 0, 0.18)", "$type": "shadow" },
+    "media":      { "$value": "0 32px 80px rgba(0, 0, 0, 0.45)", "$type": "shadow", "$description": "Dark media frames on dark surfaces." }
+  },
+
+  "container": {
+    "max-width":  { "$value": "1280px", "$type": "dimension" },
+    "padding": {
+      "mobile":   { "$value": "20px",   "$type": "dimension" },
+      "tablet":   { "$value": "32px",   "$type": "dimension" },
+      "desktop":  { "$value": "48px",   "$type": "dimension" }
+    }
+  },
+
+  "$brand-rules": {
+    "$description": "Cross-cutting constraints. Not tokens themselves but bound to the design system.",
+    "gradient-usage": "Signature gradient appears at most ONCE per page (hero accent, divider, or reading-progress bar). Never on multiple surfaces simultaneously.",
+    "rounded-corners": "Default is hard corners (radius.none). Only rounded for specific surfaces marked above.",
+    "typography-pairing": "Display + Body share Söhne. Mono is exclusively JetBrains Mono. Two type families, no exceptions.",
+    "case-study-cover-aspect": "1200x1500 (4:5 portrait) for case study covers.",
+    "voice-rules": "Short sentences. Founders-to-founders. No marketing fluff. No 'leverage' or 'synergy'. Naira-first pricing."
+  }
+}

@@ -1,0 +1,162 @@
+/* ═════════════════════════════════════════════════════════════
+   Kree8studios · tokens.css
+   Generated from design-tokens.json · single source of truth.
+   Pull this file into every page (or wire via Tailwind v4 @theme).
+   ═════════════════════════════════════════════════════════════ */
+
+:root {
+  /* ── COLOR · BRAND ── */
+  --color-violet-core:    #3D1E6E;
+  --color-violet-active:  #9B6FE6;
+  --color-violet-tint:    #F4EEFB;
+  --color-electric-blue:  #0473C2;
+  --color-cyan-bright:    #06B6D4;
+  --color-indigo-deep:    #1E1B4B;
+
+  /* Aliases for legacy --brand and --accent slots */
+  --brand:    var(--color-violet-core);
+  --accent:   var(--color-electric-blue);
+
+  /* ── COLOR · SURFACE ── */
+  --color-paper-50:    #FAFAFA;
+  --color-canvas:      #F5F2EE;
+  --color-canvas-elev: #EEEAE4;
+  --color-ink-1000:    #080614;
+  --color-midnight:    #100824;
+
+  /* Aliases */
+  --canvas:      var(--color-canvas);
+  --canvas-elev: var(--color-canvas-elev);
+
+  /* ── COLOR · TEXT ── */
+  --text-primary:    #1A1721;
+  --text-secondary:  #4A4252;
+  --text-muted:      #7A6B92;
+
+  /* ── COLOR · BORDER ── */
+  --border-subtle:   #E4DED5;
+  --border-strong:   #C8BFB1;
+
+  /* ── COLOR · FEEDBACK ── */
+  --color-success:   #1E8E5C;
+  --color-error:     #C92638;
+  --color-signature-red: #E74C5C;
+
+  /* ── GRADIENT (use ONCE per page) ── */
+  --gradient-signature: linear-gradient(90deg, #3D1E6E 0%, #9B6FE6 50%, #0473C2 100%);
+
+  /* ── TYPOGRAPHY ── */
+  --font-display: Söhne, "Inter Display", system-ui, -apple-system, sans-serif;
+  --font-body:    Söhne, Inter, system-ui, -apple-system, sans-serif;
+  --font-mono:    "JetBrains Mono", "SF Mono", Menlo, Consolas, monospace;
+
+  /* Type scale */
+  --fs-display-xl:  clamp(48px, 8vw, 128px);
+  --fs-display-lg:  clamp(40px, 6vw, 96px);
+  --fs-display-md:  clamp(28px, 4vw, 56px);
+  --fs-h1:          clamp(34px, 4.5vw, 64px);
+  --fs-h2:          clamp(24px, 2.4vw, 32px);
+  --fs-h3:          clamp(20px, 2vw, 26px);
+  --fs-body-lg:     clamp(17px, 1.5vw, 21px);
+  --fs-body-md:     15px;
+  --fs-body-sm:     13px;
+  --fs-caption:     12px;
+  --fs-mono-sm:     11px;
+  --fs-mono-xs:     10px;
+
+  /* Tracking */
+  --ls-display:     -0.04em;
+  --ls-headline:    -0.025em;
+  --ls-body:        0;
+  --ls-mono-caption: 0.10em;
+  --ls-mono-label:   0.06em;
+
+  /* Leading */
+  --lh-tight:    0.94;
+  --lh-snug:     1.1;
+  --lh-normal:   1.4;
+  --lh-relaxed:  1.55;
+  --lh-loose:    1.65;
+
+  /* ── SPACING ── */
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-5:  20px;
+  --space-6:  24px;
+  --space-8:  32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+  --space-32: 128px;
+  --space-40: 160px;
+  --space-50: 200px;
+
+  /* ── RADIUS ── */
+  --radius-none: 0;
+  --radius-sm:   4px;
+  --radius-md:   12px;
+  --radius-lg:   18px;
+  --radius-full: 9999px;
+
+  /* ── DURATION ── */
+  --duration-instant: 120ms;
+  --duration-small:   180ms;
+  --duration-medium:  240ms;
+  --duration-step:    320ms;
+  --duration-large:   480ms;
+  --duration-ambient: 800ms;
+  --duration-loop:    40s;
+
+  /* ── EASING ── */
+  --ease-default:    cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-out:        cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-expressive: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* ── BREAKPOINTS (reference only; consumed via media queries) ── */
+  --bp-sm:  640px;
+  --bp-md:  768px;
+  --bp-lg:  1024px;
+  --bp-xl:  1280px;
+  --bp-2xl: 1440px;
+
+  /* ── Z-INDEX ── */
+  --z-behind:  -1;
+  --z-base:    0;
+  --z-raised:  1;
+  --z-sticky:  20;
+  --z-nav:     50;
+  --z-drawer:  60;
+  --z-modal:   80;
+  --z-overlay: 100;
+
+  /* ── SHADOW ── */
+  --shadow-card-soft: 0 4px 24px rgba(8, 6, 20, 0.08);
+  --shadow-card-lift: 0 32px 80px rgba(0, 0, 0, 0.18);
+  --shadow-media:     0 32px 80px rgba(0, 0, 0, 0.45);
+
+  /* ── CONTAINER ── */
+  --container-max:   1280px;
+  --container-pad:   20px;
+}
+
+@media (min-width: 768px) {
+  :root { --container-pad: 32px; }
+}
+@media (min-width: 1024px) {
+  :root { --container-pad: 48px; }
+}
+
+/* Dark mode override (optional · the toggle in nav reads this) */
+[data-theme="dark"] {
+  --canvas:        #14101D;
+  --canvas-elev:   #1C1828;
+  --text-primary:  #FAFAFA;
+  --text-secondary: rgba(250, 250, 250, 0.78);
+  --text-muted:    rgba(250, 250, 250, 0.55);
+  --border-subtle: rgba(250, 250, 250, 0.12);
+  --border-strong: rgba(250, 250, 250, 0.24);
+}
