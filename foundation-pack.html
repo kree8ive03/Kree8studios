@@ -1546,6 +1546,8 @@ input { font: inherit; color: inherit; }
   color: var(--brand);
 }
 [data-theme="dark"] .closing .btn--primary::before { background: var(--color-midnight-elevated); }
+[data-theme="dark"] .closing .btn--primary .btn__arrow,
+[data-theme="dark"] .closing .btn--primary .btn__label { color: var(--color-violet-lifted-hover); }
 
 /* ─────────────────────────────────────────────────────────────
    FOOTER · 4-col grid desktop, 1-col mobile
@@ -2220,7 +2222,7 @@ input { font: inherit; color: inherit; }
   border: 1px solid var(--border-subtle);
   background: var(--canvas-elev);
   display: grid;
-  grid-template-rows: auto auto auto 1fr auto auto;
+  grid-template-rows: auto auto 1fr auto auto;
   gap: 16px;
   position: relative;
   transition: transform var(--duration-medium) var(--ease-default),
@@ -2255,26 +2257,6 @@ input { font: inherit; color: inherit; }
   font: 500 18px/1.3 var(--font-display);
   letter-spacing: -0.01em;
   color: var(--text-primary);
-}
-.fp-tier__price {
-  padding-block: 20px;
-  border-top: 1px solid var(--border-subtle);
-  border-bottom: 1px solid var(--border-subtle);
-  display: flex;
-  align-items: baseline;
-  gap: 2px;
-  font: 500 clamp(36px, 5vw, 56px)/1 var(--font-display);
-  letter-spacing: -0.025em;
-}
-.fp-tier__price-sym {
-  font-size: 0.5em;
-  color: var(--text-muted);
-  margin-right: 2px;
-}
-.fp-tier__price-plus {
-  font-size: 0.45em;
-  color: var(--text-muted);
-  margin-left: 4px;
 }
 .fp-tier__includes-label {
   font: 500 10px/1 var(--font-mono);
@@ -2468,7 +2450,6 @@ body.is-nav-dark .theme-toggle svg { stroke: var(--color-paper-50); }
         <li><a href="foundation-pack.html" aria-current="page">Foundation Pack</a></li>
         <li><a href="work.html">Work</a></li>
         <li><a href="studio.html">Studio</a></li>
-        <li><a href="work.html">Selected work</a></li>
         <li><a href="journal.html">Journal</a></li>
       </ul>
     </nav>
@@ -2504,7 +2485,7 @@ body.is-nav-dark .theme-toggle svg { stroke: var(--color-paper-50); }
   </ul>
   <div class="drawer__meta">
     <span class="caption">Lagos, NG</span>
-    <a href="mailto:hello@kree8studios.com" class="body-md">hello@kree8studios.com</a>
+    <a href="mailto:hq@kree8studios.com.ng" class="body-md">hq@kree8studios.com.ng</a>
   </div>
 </div>
 
@@ -2863,7 +2844,6 @@ body.is-nav-dark .theme-toggle svg { stroke: var(--color-paper-50); }
         <article class="fp-tier">
           <span class="fp-tier__name">Launch</span>
           <span class="fp-tier__for">For founders shipping their first product.</span>
-          <div class="fp-tier__price"><span class="fp-tier__price-sym">₦</span>850,000</div>
           <span class="fp-tier__includes-label">What's in it</span>
           <ul class="fp-tier__includes">
             <li>Brand strategy + voice</li>
@@ -2885,7 +2865,6 @@ body.is-nav-dark .theme-toggle svg { stroke: var(--color-paper-50); }
           <span class="fp-tier__badge">Recommended</span>
           <span class="fp-tier__name">Standard</span>
           <span class="fp-tier__for">For founders raising or scaling.</span>
-          <div class="fp-tier__price"><span class="fp-tier__price-sym">₦</span>1,200,000</div>
           <span class="fp-tier__includes-label">Everything in Launch, plus</span>
           <ul class="fp-tier__includes">
             <li>Full identity system + guidelines</li>
@@ -2906,7 +2885,6 @@ body.is-nav-dark .theme-toggle svg { stroke: var(--color-paper-50); }
         <article class="fp-tier">
           <span class="fp-tier__name">Extended</span>
           <span class="fp-tier__for">For funded teams going wide.</span>
-          <div class="fp-tier__price"><span class="fp-tier__price-sym">₦</span>1,800,000<span class="fp-tier__price-plus">+</span></div>
           <span class="fp-tier__includes-label">Everything in Standard, plus</span>
           <ul class="fp-tier__includes">
             <li>Multi-market brand guidelines</li>
@@ -3100,7 +3078,7 @@ body.is-nav-dark .theme-toggle svg { stroke: var(--color-paper-50); }
         <p>The brand studio for African founders building for the world.</p>
         <div class="lines">
           <span>Lagos, Nigeria</span>
-          <a href="mailto:hello@kree8studios.com">hello@kree8studios.com</a>
+          <a href="mailto:hq@kree8studios.com.ng">hq@kree8studios.com.ng</a>
         </div>
       </div>
       <div class="footer__col">
